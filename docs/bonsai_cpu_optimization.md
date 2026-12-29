@@ -89,4 +89,4 @@ Because `prism-llama.cpp` already supports recurrent-state rollback and built-in
 
 ---
 
-*Tooling note: Kernel prototyping, benchmarking, and pre-publish code review were conducted with assistance from Google Antigravity and DeepSeek-V4.1-Flash; all results were compiled, bit-exactness unit-tested, and measured on local x86-64 AVX2 hardware.*
+*Tooling note: All C++ kernels, benchmark scripts, and write-ups were written by Google Antigravity and reviewed with DeepSeek-V4.1-Flash under my direction (I do not write code myself). Everything was compiled, bit-exactness unit-tested, and measured on local x86-64 AVX2 hardware.*

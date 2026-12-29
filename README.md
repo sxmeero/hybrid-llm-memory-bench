@@ -128,5 +128,5 @@ See [`docs/bonsai_cpu_optimization.md`](docs/bonsai_cpu_optimization.md) (data u
 
 ## Tooling & Reproducibility Note
 
-Benchmark harnesses, analysis scripts, documentation, and code reviews were produced with assistance from Google Antigravity and DeepSeek-V4.1-Flash. Every reported metric is backed by committed summary artifacts under `experiments/results/` and deterministic unit tests (`pytest`).
+All code, benchmark harnesses, analysis scripts, and write-ups in this repository were written by Google Antigravity and reviewed with DeepSeek-V4.1-Flash under my direction (I do not write code myself). Every reported metric is backed by real hardware runs, committed summary artifacts under `experiments/results/`, and passing unit tests (`pytest`).
 
