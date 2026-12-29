@@ -15,7 +15,8 @@ Measured on NVIDIA L40S (48 GB, `vllm==0.36.0`, `gpu_memory_utilization=0.80`):
 |---|---:|---:|---:|---:|---:|
 | `Qwen3-4B-Instruct-2507` bf16 (dense baseline) | 7.64 GiB | 192,256 | 1.00× | 6,970 | 36.3 |
 | `Qwen3.5-4B` bf16 (hybrid 24 GDN + 8 attn) | 7.92 GiB | 780,340 | **4.06×** | 14,219 | 53.6 |
-| `Qwen3.5-4B` AWQ + `fp8` KV + `bf16` state | 3.21 GiB | 1,838,998 | **9.57×** (10.41× @64k) | 14,103 | **119.6 (3.29×)** |
+| `QuantTrio/Qwen3.5-4B-AWQ` + `fp8` KV + `bf16` state (lossless) | 4.93 GiB | 1,736,073 | **9.03×** | 19,267 (@16k) | **116.9 (@16k; 133.7 @1k)** |
+| `cyankiwi/Qwen3.5-4B-AWQ-4bit` + `fp8` KV + `bf16` state | 3.21 GiB | 1,838,998 | **9.57×** (10.41× @64k) | 14,103 | **119.6 (3.29×)** |
 | `Qwen3.5-4B` AWQ + `int4` KV + `bf16` state | 3.21 GiB | 3,349,410 | **17.42×** | — | — |
 | `Granite-4.0-micro` bf16 (dense 40 attn) | — | 364,928 | 1.90× | 8,655 | 40.9 |
 | `Granite-4.0-h-micro` FP8 + `fp8` KV + `bf16` state | ~3.2 GiB | **5,367,954** | **27.92×** (14.7× dense Granite) | **29,045** | **143.3 (3.95×)** |
@@ -33,6 +34,8 @@ Evaluated across 3 paired seeds (**3,000 MMLU-Pro + 900 GSM8K** items per config
 | `axteam/Qwen3.5-4B-AWQ-4bit` (seed 0, 1024 cap) | 0.4210 | 0.9500 | 0.95 | **−2.7% — fails gate** |
 
 > **Pitfall:** Single-seed testing made `cyankiwi` AWQ look near parity (`−0.2%` vs. baseline on seed 0), while 3 paired seeds exposed a highly significant `−3.97%` MMLU-Pro drop (`p < 0.0001`). Always verify quantization checkpoints across multiple paired seeds.
+>
+> **Why `QuantTrio` is lossless while `cyankiwi` drops ~4%:** Live vLLM memory profiling on L40S shows `QuantTrio` (`auto_awq`) loads at **4.93 GiB** (1,736,073 KV tokens, 116–134 tok/s decode) vs. `cyankiwi`'s **3.21 GiB** (1,838,998 KV tokens, 162–172 tok/s) — keeping ~1.7 GiB of sensitive layers at 16-bit trades ~25% decode speed for lossless accuracy.
 
 ### 3. Quantization safety does NOT transfer blindly across hybrid families
 | Technique | Qwen3.5-4B (Gated DeltaNet) | Granite 4.0-h-micro (Mamba-2, NoPE) |
@@ -128,5 +131,5 @@ See [`docs/bonsai_cpu_optimization.md`](docs/bonsai_cpu_optimization.md) (data u
 
 ## Tooling & Reproducibility Note
 
-All code, benchmark harnesses, analysis scripts, and write-ups in this repository were written by Google Antigravity and reviewed with DeepSeek-V4.1-Flash under my direction (I did not write the code myself). Every reported metric is backed by real hardware runs, committed summary artifacts under `experiments/results/`, and passing unit tests (`pytest`).
+All code, benchmark harnesses, analysis scripts, and write-ups in this repository were written and reviewed with AI coding assistants (DeepSeek and Google Antigravity, with pre-publish audits by DeepSeek-V4.1-Flash) under my direction (I did not write the code myself). Every reported metric is backed by real Modal L40S GPU and local CPU runs, committed summary artifacts under `experiments/results/` (including independent L40S spot-checks `retest_vllm_*.json`), and passing unit tests (`pytest`).
 

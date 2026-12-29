@@ -73,7 +73,8 @@ Notes:
 | Qwen3.5-4B bf16 + int4_per_token_head KV | 2,553,698 | 13.28x | 2048 / 1621 | 7.92 |
 | Qwen3.5-4B bf16 + bf16 state | 817,671 | 4.25x | 320 / 2675 | 7.92 |
 | Qwen3.5-4B-AWQ-4bit (auto) | 920,024 | 4.79x | 576 / 1752 | 3.20 |
-| AWQ + fp8 KV + bf16 state (locked) | 1,838,998 | 9.57x | 576 / 3502 | 3.21 |
+| QuantTrio AWQ + fp8 KV + bf16 state (accuracy-first) | 1,736,073 | 9.03x | 576 / 3306 | 4.93 |
+| cyankiwi AWQ + fp8 KV + bf16 state (speed-first) | 1,838,998 | 9.57x | 576 / 3502 | 3.21 |
 | AWQ + int4_per_token_head KV + bf16 state | 3,349,410 | 17.42x | 1088 / 3598 | 3.21 |
 
 `int8_per_token_head` / `int4_per_token_head` are vLLM 0.36 KV-cache dtypes (accepted by
@@ -97,7 +98,8 @@ At `max_model_len=20480`:
 | Qwen3.5-4B bf16 + int4_per_token_head KV | 19,389 / 20,258 / 17,610 / 14,992 | 78.6 / 77.4 / 75.6 / 74.1 |
 | Qwen3.5-4B bf16 + bf16 state | 20,468 / 22,850 / 21,359 / 19,654 | 80.3 / 78.7 / 77.7 / 74.0 |
 | Qwen3.5-4B-AWQ-4bit (auto) | 23,535 / 23,660 / 22,097 / 20,684 | 167.7 / 163.0 / 160.3 / 141.5 |
-| AWQ + fp8 KV + bf16 state | 22,718 / 22,846 / 21,361 / 19,597 | 171.5 / 168.5 / 163.9 / 162.1 |
+| QuantTrio AWQ + fp8 KV + bf16 state | 16,656 / 22,281 / 21,000 / 19,267 | 133.7 / 120.6 / 116.1 / 116.9 |
+| cyankiwi AWQ + fp8 KV + bf16 state | 22,718 / 22,846 / 21,361 / 19,597 | 171.5 / 168.5 / 163.9 / 162.1 |
 | AWQ + int4_per_token_head KV + bf16 state | 21,065 / 20,348 / 17,595 / 15,062 | 165.7 / 158.7 / 155.3 / 147.6 |
 
 ## Long context (32k / 64k)

@@ -798,9 +798,7 @@ max_new=1024, IF n=20; seed 0 unless noted):
 
 ### 12.4 Qwen3.5 speed fixes: speculative decoding, FP8 checkpoint, throughput
 
-Locked stack = `cyankiwi/Qwen3.5-4B-AWQ-4bit` + fp8 KV + bf16 state (the QuantTrio AWQ
-checkpoint is the recommended accuracy-first replacement; speed is identical AWQ/Marlin
-serving). `vllm_speed_extras.py`, decode_steps=32, anchor prompt:
+Locked stack = `cyankiwi/Qwen3.5-4B-AWQ-4bit` + fp8 KV + bf16 state (note: live L40S `vllm_bench.py` retest showed `QuantTrio/Qwen3.5-4B-AWQ` uses `auto_awq` at 4.93 GiB load, 1,736,073 KV tokens / 9.03x, and 133.7/120.6/116.1/116.9 tok/s decode vs `cyankiwi`'s 3.21 GiB / 162-172 tok/s — keeping ~1.7 GiB more weights at 16-bit explains why QuantTrio is lossless). `vllm_speed_extras.py`, decode_steps=32, anchor prompt:
 
 | variant | prefill @1k/4k/16k | decode @1k/4k/16k | speedup vs plain |
 |---|---:|---:|---:|

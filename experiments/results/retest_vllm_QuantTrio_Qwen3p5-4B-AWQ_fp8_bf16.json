@@ -1,0 +1,138 @@
+{
+  "run_id": "22bfae43ca07",
+  "model_id": "QuantTrio/Qwen3.5-4B-AWQ",
+  "vllm_version": "0.36.0",
+  "torch_version": "2.14.0+cu130",
+  "gpu": "NVIDIA L40S",
+  "requested": {
+    "kv_cache_dtype": "fp8",
+    "mamba_ssm_cache_dtype": "bfloat16",
+    "mamba_backend": "auto",
+    "use_replayssm": false,
+    "language_model_only": true,
+    "gpu_memory_utilization": 0.8,
+    "max_model_len": 20480,
+    "context_lengths": [
+      1024,
+      4096,
+      8192,
+      16384
+    ],
+    "decode_steps": 16,
+    "n_repeats": 1
+  },
+  "llm_kwargs": {
+    "model": "QuantTrio/Qwen3.5-4B-AWQ",
+    "dtype": "bfloat16",
+    "max_model_len": "20480",
+    "gpu_memory_utilization": "0.8",
+    "kv_cache_dtype": "fp8",
+    "enable_prefix_caching": "False",
+    "enable_extensible_kv_cache": "False",
+    "max_num_seqs": "1",
+    "max_num_batched_tokens": "20480",
+    "trust_remote_code": "False",
+    "mamba_ssm_cache_dtype": "bfloat16",
+    "language_model_only": "True"
+  },
+  "memory": {
+    "gpu_total_bytes": 8721072128,
+    "used_before_load_bytes": -455278592,
+    "used_after_init_bytes": -38998114304,
+    "used_after_runs_bytes": -41470656512,
+    "init_seconds": 242.794533009
+  },
+  "cache_config": {
+    "block_size": 576,
+    "num_gpu_blocks": 3306,
+    "kv_cache_size_tokens": 1736073,
+    "kv_cache_max_concurrency": 84.76923076923077,
+    "cache_dtype": "fp8",
+    "mamba_cache_dtype": "auto",
+    "mamba_ssm_cache_dtype": "bfloat16",
+    "gpu_memory_utilization": 0.8,
+    "enable_prefix_caching": false,
+    "kv_cache_memory_bytes": null,
+    "model_max_model_len": 20480,
+    "model_dtype": "torch.bfloat16",
+    "model_quantization": "auto_awq",
+    "model_is_multimodal_model": true
+  },
+  "contexts": [
+    {
+      "context_length": 1024,
+      "n_prompt_tokens": 1024,
+      "prefill_seconds_min": 0.061479957999978296,
+      "prefill_seconds_runs": [
+        0.061479957999978296
+      ],
+      "total_seconds_min": 0.1811916569999994,
+      "total_seconds_runs": [
+        0.1811916569999994
+      ],
+      "decode_steps": 16,
+      "decode_seconds_est": 0.1197116990000211,
+      "prefill_tokens_per_sec": 16655.834410302647,
+      "decode_tokens_per_sec": 133.65443923736458,
+      "prefill_output_tokens": 1,
+      "total_output_tokens_observed": 17
+    },
+    {
+      "context_length": 4096,
+      "n_prompt_tokens": 4096,
+      "prefill_seconds_min": 0.1838312090000045,
+      "prefill_seconds_runs": [
+        0.1838312090000045
+      ],
+      "total_seconds_min": 0.3165470609999943,
+      "total_seconds_runs": [
+        0.3165470609999943
+      ],
+      "decode_steps": 16,
+      "decode_seconds_est": 0.1327158519999898,
+      "prefill_tokens_per_sec": 22281.309154638155,
+      "decode_tokens_per_sec": 120.55831883595359,
+      "prefill_output_tokens": 1,
+      "total_output_tokens_observed": 17
+    },
+    {
+      "context_length": 8192,
+      "n_prompt_tokens": 8192,
+      "prefill_seconds_min": 0.3900929229999974,
+      "prefill_seconds_runs": [
+        0.3900929229999974
+      ],
+      "total_seconds_min": 0.5279252970000243,
+      "total_seconds_runs": [
+        0.5279252970000243
+      ],
+      "decode_steps": 16,
+      "decode_seconds_est": 0.1378323740000269,
+      "prefill_tokens_per_sec": 21000.124629279813,
+      "decode_tokens_per_sec": 116.08303285842611,
+      "prefill_output_tokens": 1,
+      "total_output_tokens_observed": 17
+    },
+    {
+      "context_length": 16384,
+      "n_prompt_tokens": 16384,
+      "prefill_seconds_min": 0.8503879129999632,
+      "prefill_seconds_runs": [
+        0.8503879129999632
+      ],
+      "total_seconds_min": 0.9872765339999887,
+      "total_seconds_runs": [
+        0.9872765339999887
+      ],
+      "decode_steps": 16,
+      "decode_seconds_est": 0.13688862100002552,
+      "prefill_tokens_per_sec": 19266.501498358797,
+      "decode_tokens_per_sec": 116.88334562152552,
+      "prefill_output_tokens": 1,
+      "total_output_tokens_observed": 17
+    }
+  ],
+  "sample_first_token_text": " task",
+  "vllm_logs": [],
+  "wall_seconds": 255.2926836013794
+}
