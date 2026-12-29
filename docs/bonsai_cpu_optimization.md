@@ -86,3 +86,7 @@ Because `prism-llama.cpp` already supports recurrent-state rollback and built-in
 **Takeaway:**
 1. All 6 speculative runs matched plain greedy output **100% character-for-character** with `GGML_GDN_INPLACE=1` active, confirming recurrent state rollback safety.
 2. **Why `ngram` didn't give GPU-like speedups here:** On an older AVX2 CPU without AVX-VNNI, 25.6B ternary MACs/token makes multi-token verification (`~6.2 tok/s`) **ALU-bound** (~2.2× slower for 4 tokens than 1-token decode). Even with **75% draft acceptance**, net decode speed barely moved (+5.7%), while 27% acceptance lost 31%. Speculative decoding on CPU really needs AVX-VNNI / AVX-512-VNNI (where `vpdpbusd` makes verification cheap) to pay off broadly.
+
+---
+
+*Tooling note: Kernel prototyping, benchmarking, and pre-publish code review were conducted with assistance from Google Antigravity and DeepSeek-V4.1-Flash; all results were compiled, bit-exactness unit-tested, and measured on local x86-64 AVX2 hardware.*
