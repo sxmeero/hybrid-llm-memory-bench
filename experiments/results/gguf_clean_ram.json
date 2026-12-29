@@ -1,0 +1,34 @@
+{
+  "granite_ud_q4_k_xl": {
+    "load_hwm_mb": 3239.7,
+    "peak_hwm_mb": 3437.8,
+    "prompt_tokens": 377,
+    "predicted_tokens": 16,
+    "prefill_tok_s": 37.927199093449396,
+    "decode_tok_s": 10.485624209209174
+  },
+  "qwen35_q4_k_m": {
+    "load_hwm_mb": 4212.4,
+    "peak_hwm_mb": 4300.4,
+    "prompt_tokens": 358,
+    "predicted_tokens": 16,
+    "prefill_tok_s": 25.828715789036245,
+    "decode_tok_s": 7.432078236992129
+  },
+  "nemotron3_nano_4b_q4_k_m": {
+    "load_hwm_mb": 3417.5,
+    "peak_hwm_mb": 3654.6,
+    "prompt_tokens": 364,
+    "predicted_tokens": 16,
+    "prefill_tok_s": 17.41156515381372,
+    "decode_tok_s": 6.787508450448021
+  },
+  "minicpm5_2b_q4_k_m": {
+    "load_hwm_mb": 2631.3,
+    "peak_hwm_mb": 2661.2,
+    "prompt_tokens": 365,
+    "predicted_tokens": 16,
+    "prefill_tok_s": 48.55883368333387,
+    "decode_tok_s": 13.341231342287967
+  }
+}

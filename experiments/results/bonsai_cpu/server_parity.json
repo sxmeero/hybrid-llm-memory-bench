@@ -1,0 +1,44 @@
+{
+  "commit": "906bca3",
+  "load_s": 6.55,
+  "rss_start_kb": {
+    "VmHWM": 7339392,
+    "VmRSS": 7339392
+  },
+  "rss_end_kb": {
+    "VmHWM": 7655288,
+    "VmRSS": 7655288
+  },
+  "exact_match_vs_base": "4/4",
+  "matches": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "avg_dec_tps": 3.394,
+  "avg_pp_tps": 5.608,
+  "nll_96tok_pp_tps": 6.104,
+  "top5_logprobs": [
+    [
+      "\n\n",
+      -1.55195
+    ],
+    [
+      " The",
+      -1.70327
+    ],
+    [
+      " For",
+      -1.90553
+    ],
+    [
+      " A",
+      -2.84411
+    ],
+    [
+      " If",
+      -2.85663
+    ]
+  ]
+}

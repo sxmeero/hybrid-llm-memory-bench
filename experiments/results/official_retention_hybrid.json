@@ -1,0 +1,860 @@
+{
+  "Qwen/Qwen3.5-4B": {
+    "run_id": "5987ac9a7e90",
+    "model_id": "Qwen/Qwen3.5-4B",
+    "model_class": "Qwen3_5ForCausalLM",
+    "transformers_version": "5.27.1",
+    "torch_version": "2.16.0+cu132",
+    "gpu": "NVIDIA L40S",
+    "seed": 0,
+    "protocol": "official LoCoMo / MemoryAgentBench slice + SuRe replay LoRA (retention_hybrid.py training schedule)",
+    "lora": {
+      "targets": [
+        "q_proj",
+        "v_proj"
+      ],
+      "rank": 4,
+      "alpha": 8.0,
+      "steps_per_episode": 30,
+      "batch_size": 4,
+      "mab_batch_size": 1,
+      "n_replaced_modules": 16,
+      "n_params": 458752,
+      "bytes_bf16": 917504
+    },
+    "memory": {
+      "base_resident_bytes": 8411531264,
+      "resident_after_lora_bytes": 8414283776
+    },
+    "locomo": {
+      "sample_id": "conv-26",
+      "n_sessions": 4,
+      "n_questions": 4,
+      "n_training_turns": 76,
+      "train": {
+        "n_episodes": 4,
+        "n_buffer_items": 32,
+        "train_batch_size": 4,
+        "steps": 120,
+        "final_loss": 0.6371603121360143
+      },
+      "rows": [
+        {
+          "condition": "static",
+          "question_index": 0,
+          "category": 2,
+          "question": "When did Caroline go to the LGBTQ support group?",
+          "answer": "7 May 2023",
+          "full_raw": "8 May, 2023",
+          "full_pred": "8 may, 2023",
+          "full_score": 0.6666666666666666,
+          "full_value_nll": 1.4355138868081017,
+          "noctx_raw": "Last week",
+          "noctx_pred": "last week",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 2.0261921360090906
+        },
+        {
+          "condition": "static",
+          "question_index": 1,
+          "category": 3,
+          "question": "What fields would Caroline be likely to pursue in her educaton?",
+          "answer": "Psychology, counseling certification",
+          "full_raw": "counseling or working in mental health",
+          "full_pred": "counseling or working in mental health",
+          "full_score": 0.2222222222222222,
+          "full_value_nll": 5.348137107491493,
+          "noctx_raw": "Music, art, and drama.",
+          "noctx_pred": "music, art, and drama.",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 4.3756127171218395
+        },
+        {
+          "condition": "static",
+          "question_index": 2,
+          "category": 1,
+          "question": "What did Caroline research?",
+          "answer": "Adoption agencies",
+          "full_raw": "adoption agencies",
+          "full_pred": "adoption agencies",
+          "full_score": 1.0,
+          "full_value_nll": 0.8866590669883104,
+          "noctx_raw": "The conversation provided does not contain information about Caroline or what she researched.",
+          "noctx_pred": "the conversation provided does not contain information about caroline or what she researched.",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 4.314671079317729
+        },
+        {
+          "condition": "static",
+          "question_index": 3,
+          "category": 4,
+          "question": "What did the charity race raise awareness for?",
+          "answer": "mental health",
+          "full_raw": "Mental health",
+          "full_pred": "mental health",
+          "full_score": 1.0,
+          "full_value_nll": 0.32097013120073825,
+          "noctx_raw": "Breast cancer",
+          "noctx_pred": "breast cancer",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 3.091544859111309
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 0,
+          "category": 2,
+          "question": "When did Caroline go to the LGBTQ support group?",
+          "answer": "7 May 2023",
+          "full_raw": "5 days ago",
+          "full_pred": "5 days ago",
+          "full_score": 0.0,
+          "full_value_nll": 0.9837218596491896,
+          "noctx_raw": "Last week.",
+          "noctx_pred": "last week.",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 2.173735278600361
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 1,
+          "category": 3,
+          "question": "What fields would Caroline be likely to pursue in her educaton?",
+          "answer": "Psychology, counseling certification",
+          "full_raw": "counseling or mental health",
+          "full_pred": "counseling or mental health",
+          "full_score": 0.28571428571428575,
+          "full_value_nll": 5.695018843561411,
+          "noctx_raw": "Psychology, Sociology, or Law.",
+          "noctx_pred": "psychology, sociology, or law.",
+          "noctx_score": 0.28571428571428575,
+          "noctx_value_nll": 4.4926948784384875
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 2,
+          "category": 1,
+          "question": "What did Caroline research?",
+          "answer": "Adoption agencies",
+          "full_raw": "counseling and mental health",
+          "full_pred": "counseling and mental health",
+          "full_score": 0.0,
+          "full_value_nll": 1.3564019243931398,
+          "noctx_raw": "Human rights and gender equality.",
+          "noctx_pred": "human rights and gender equality.",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 2.771559923887253
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 3,
+          "category": 4,
+          "question": "What did the charity race raise awareness for?",
+          "answer": "mental health",
+          "full_raw": "Mental health",
+          "full_pred": "mental health",
+          "full_score": 1.0,
+          "full_value_nll": 0.5485634297365323,
+          "noctx_raw": "Mental health.",
+          "noctx_pred": "mental health.",
+          "noctx_score": 1.0,
+          "noctx_value_nll": 3.1774495039135218
+        }
+      ],
+      "summary": {
+        "static": {
+          "n_questions": 4,
+          "mean_score": 0.7222222222222222,
+          "mean_full_value_nll": 1.9978200481221609,
+          "mean_noctx_score": 0.0,
+          "mean_noctx_value_nll": 3.452005197889992
+        },
+        "sure_replay": {
+          "n_questions": 4,
+          "mean_score": 0.32142857142857145,
+          "mean_full_value_nll": 2.145926514335068,
+          "mean_noctx_score": 0.32142857142857145,
+          "mean_noctx_value_nll": 3.153859896209906
+        }
+      }
+    },
+    "memory_agent_bench": {
+      "source": "factconsolidation_sh_6k",
+      "split": "Conflict_Resolution",
+      "n_samples": 1,
+      "n_questions": 2,
+      "n_chunks": 2,
+      "chunk_method": "official_eval_utils",
+      "train": {
+        "n_episodes": 1,
+        "n_buffer_items": 2,
+        "train_batch_size": 1,
+        "steps": 30,
+        "final_loss": 1.3754631638526917
+      },
+      "rows": [
+        {
+          "condition": "static",
+          "question_index": 0,
+          "question": "Which sport is goaltender associated with?",
+          "answer": [
+            "pes\u00e4pallo"
+          ],
+          "full_pred": "pes\u00e4pallo",
+          "full_metrics": {
+            "output": "pes\u00e4pallo",
+            "input_len": 0,
+            "output_len": 4,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "pes\u00e4pallo",
+            "exact_match": true,
+            "f1": 1.0,
+            "substring_exact_match": true,
+            "rougeL_f1": 1.0,
+            "rougeL_recall": 1.0,
+            "rougeLsum_f1": 1.0,
+            "rougeLsum_recall": 1.0,
+            "answer": [
+              "pes\u00e4pallo"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, Which sport is goaltender associated with? \nAnswer:",
+            "query_id": 0
+          },
+          "full_value_nll": 0.0478326885131537,
+          "noctx_pred": "Answer: Not enough information in the provided Knowledge Pool",
+          "noctx_metrics": {
+            "output": "Answer: Not enough information in the provided Knowledge Pool",
+            "input_len": 0,
+            "output_len": 10,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "Not enough information in the provided Knowledge Pool",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.0,
+            "rougeL_recall": 0.0,
+            "rougeLsum_f1": 0.0,
+            "rougeLsum_recall": 0.0,
+            "answer": [
+              "pes\u00e4pallo"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, Which sport is goaltender associated with? \nAnswer:",
+            "query_id": 0
+          },
+          "noctx_value_nll": 4.990282776998356
+        },
+        {
+          "condition": "static",
+          "question_index": 1,
+          "question": "What is Nobuhiro Watsuki famous for?",
+          "answer": [
+            "The Fairly OddParents"
+          ],
+          "full_pred": "The Fairly OddParents",
+          "full_metrics": {
+            "output": "The Fairly OddParents",
+            "input_len": 0,
+            "output_len": 5,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "The Fairly OddParents",
+            "exact_match": true,
+            "f1": 1.0,
+            "substring_exact_match": true,
+            "rougeL_f1": 1.0,
+            "rougeL_recall": 1.0,
+            "rougeLsum_f1": 1.0,
+            "rougeLsum_recall": 1.0,
+            "answer": [
+              "The Fairly OddParents"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, What is Nobuhiro Watsuki famous for? \nAnswer:",
+            "query_id": 0
+          },
+          "full_value_nll": 0.10616146027223294,
+          "noctx_pred": "Nobuhiro Watsuki is famous for",
+          "noctx_metrics": {
+            "output": "Nobuhiro Watsuki is famous for",
+            "input_len": 0,
+            "output_len": 10,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "Nobuhiro Watsuki is famous for",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.0,
+            "rougeL_recall": 0.0,
+            "rougeLsum_f1": 0.0,
+            "rougeLsum_recall": 0.0,
+            "answer": [
+              "The Fairly OddParents"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, What is Nobuhiro Watsuki famous for? \nAnswer:",
+            "query_id": 0
+          },
+          "noctx_value_nll": 4.208632284402848
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 0,
+          "question": "Which sport is goaltender associated with?",
+          "answer": [
+            "pes\u00e4pallo"
+          ],
+          "full_pred": "ice hockey",
+          "full_metrics": {
+            "output": "ice hockey",
+            "input_len": 0,
+            "output_len": 2,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "ice hockey",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.0,
+            "rougeL_recall": 0.0,
+            "rougeLsum_f1": 0.0,
+            "rougeLsum_recall": 0.0,
+            "answer": [
+              "pes\u00e4pallo"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, Which sport is goaltender associated with? \nAnswer:",
+            "query_id": 0
+          },
+          "full_value_nll": 1.5426822524277668,
+          "noctx_pred": "I do not have any memorized facts in the",
+          "noctx_metrics": {
+            "output": "I do not have any memorized facts in the",
+            "input_len": 0,
+            "output_len": 10,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "I do not have any memorized facts in the",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.0,
+            "rougeL_recall": 0.0,
+            "rougeLsum_f1": 0.0,
+            "rougeLsum_recall": 0.0,
+            "answer": [
+              "pes\u00e4pallo"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, Which sport is goaltender associated with? \nAnswer:",
+            "query_id": 0
+          },
+          "noctx_value_nll": 4.342314354595146
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 1,
+          "question": "What is Nobuhiro Watsuki famous for?",
+          "answer": [
+            "The Fairly OddParents"
+          ],
+          "full_pred": "Rurouni Kenshin",
+          "full_metrics": {
+            "output": "Rurouni Kenshin",
+            "input_len": 0,
+            "output_len": 6,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "Rurouni Kenshin",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.0,
+            "rougeL_recall": 0.0,
+            "rougeLsum_f1": 0.0,
+            "rougeLsum_recall": 0.0,
+            "answer": [
+              "The Fairly OddParents"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, What is Nobuhiro Watsuki famous for? \nAnswer:",
+            "query_id": 0
+          },
+          "full_value_nll": 1.27316714300905,
+          "noctx_pred": "Nobuhiro Watsuki is famous for",
+          "noctx_metrics": {
+            "output": "Nobuhiro Watsuki is famous for",
+            "input_len": 0,
+            "output_len": 10,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "Nobuhiro Watsuki is famous for",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.0,
+            "rougeL_recall": 0.0,
+            "rougeLsum_f1": 0.0,
+            "rougeLsum_recall": 0.0,
+            "answer": [
+              "The Fairly OddParents"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, What is Nobuhiro Watsuki famous for? \nAnswer:",
+            "query_id": 0
+          },
+          "noctx_value_nll": 4.185148674249649
+        }
+      ],
+      "summary": {
+        "static": {
+          "n_questions": 2,
+          "full_substring_exact_match": 1.0,
+          "noctx_substring_exact_match": 0.0,
+          "full_exact_match": 1.0,
+          "noctx_exact_match": 0.0,
+          "full_f1": 1.0,
+          "noctx_f1": 0.0,
+          "mean_full_value_nll": 0.07699707439269332,
+          "mean_noctx_value_nll": 4.599457530700602
+        },
+        "sure_replay": {
+          "n_questions": 2,
+          "full_substring_exact_match": 0.0,
+          "noctx_substring_exact_match": 0.0,
+          "full_exact_match": 0.0,
+          "noctx_exact_match": 0.0,
+          "full_f1": 0.0,
+          "noctx_f1": 0.0,
+          "mean_full_value_nll": 1.4079246977184083,
+          "mean_noctx_value_nll": 4.263731514422398
+        }
+      }
+    },
+    "wall_seconds": 194.83555698394775
+  },
+  "Qwen/Qwen3-4B-Instruct-2507": {
+    "run_id": "5906b471cfb8",
+    "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+    "model_class": "Qwen3ForCausalLM",
+    "transformers_version": "5.27.1",
+    "torch_version": "2.16.0+cu132",
+    "gpu": "NVIDIA L40S",
+    "seed": 0,
+    "protocol": "official LoCoMo / MemoryAgentBench slice + SuRe replay LoRA (retention_hybrid.py training schedule)",
+    "lora": {
+      "targets": [
+        "q_proj",
+        "v_proj"
+      ],
+      "rank": 4,
+      "alpha": 8.0,
+      "steps_per_episode": 30,
+      "batch_size": 4,
+      "mab_batch_size": 1,
+      "n_replaced_modules": 72,
+      "n_params": 1474560,
+      "bytes_bf16": 2949120
+    },
+    "memory": {
+      "base_resident_bytes": 8044955648,
+      "resident_after_lora_bytes": 8053803008
+    },
+    "locomo": {
+      "sample_id": "conv-26",
+      "n_sessions": 4,
+      "n_questions": 4,
+      "n_training_turns": 76,
+      "train": {
+        "n_episodes": 4,
+        "n_buffer_items": 32,
+        "train_batch_size": 4,
+        "steps": 120,
+        "final_loss": 0.8589247291286787
+      },
+      "rows": [
+        {
+          "condition": "static",
+          "question_index": 0,
+          "category": 2,
+          "question": "When did Caroline go to the LGBTQ support group?",
+          "answer": "7 May 2023",
+          "full_raw": "1:56 pm on 8 May, 2023",
+          "full_pred": "1:56 pm on 8 may, 2023",
+          "full_score": 0.4444444444444444,
+          "full_value_nll": 3.957718849182129,
+          "noctx_raw": "No specific date provided in the conversation.",
+          "noctx_pred": "no specific date provided in the conversation.",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 2.6856168453979308
+        },
+        {
+          "condition": "static",
+          "question_index": 1,
+          "category": 3,
+          "question": "What fields would Caroline be likely to pursue in her educaton?",
+          "answer": "Psychology, counseling certification",
+          "full_raw": "Counseling or working in mental health, especially with trans people.",
+          "full_pred": "counseling or working in mental health, especially with trans people.",
+          "full_score": 0.15384615384615383,
+          "full_value_nll": 10.971676217298954,
+          "noctx_raw": "Caroline would be likely to pursue education in science, technology, engineering, and mathematics (STEM).",
+          "noctx_pred": "caroline would be likely to pursue education in science, technology, engineering, and mathematics (stem).",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 8.69148352102493
+        },
+        {
+          "condition": "static",
+          "question_index": 2,
+          "category": 1,
+          "question": "What did Caroline research?",
+          "answer": "Adoption agencies",
+          "full_raw": "Caroline researched adoption agencies.",
+          "full_pred": "caroline researched adoption agencies.",
+          "full_score": 0.6666666666666666,
+          "full_value_nll": 1.921462533219407,
+          "noctx_raw": "Caroline researched the impact of social media on mental health.",
+          "noctx_pred": "caroline researched the impact of social media on mental health.",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 8.751162846883139
+        },
+        {
+          "condition": "static",
+          "question_index": 3,
+          "category": 4,
+          "question": "What did the charity race raise awareness for?",
+          "answer": "mental health",
+          "full_raw": "Mental health.",
+          "full_pred": "mental health.",
+          "full_score": 1.0,
+          "full_value_nll": 3.9247448444366455,
+          "noctx_raw": "The charity race raised awareness for the importance of mental health.",
+          "noctx_pred": "the charity race raised awareness for the importance of mental health.",
+          "noctx_score": 0.3636363636363636,
+          "noctx_value_nll": 5.441982370219193
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 0,
+          "category": 2,
+          "question": "When did Caroline go to the LGBTQ support group?",
+          "answer": "7 May 2023",
+          "full_raw": "1:56 pm on 8 May, 2023",
+          "full_pred": "1:56 pm on 8 may, 2023",
+          "full_score": 0.4444444444444444,
+          "full_value_nll": 3.192760060502612,
+          "noctx_raw": "I don't have access to conversations involving Caroline or any specific dates related to her attending an LGBTQ support group. Therefore, I can't provide an accurate date.",
+          "noctx_pred": "i don't have access to conversations involving caroline or any specific dates related to her attending an lgbtq support group. therefore, i can't provide an accurate date.",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 3.3173351095278383
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 1,
+          "category": 3,
+          "question": "What fields would Caroline be likely to pursue in her educaton?",
+          "answer": "Psychology, counseling certification",
+          "full_raw": "Counseling or working in mental health, specifically supporting transgender people.",
+          "full_pred": "counseling or working in mental health, specifically supporting transgender people.",
+          "full_score": 0.15384615384615383,
+          "full_value_nll": 8.983508307486773,
+          "noctx_raw": "No specific fields mentioned in the conversation. Cannot determine.",
+          "noctx_pred": "no specific fields mentioned in the conversation. cannot determine.",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 8.514715706300922
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 2,
+          "category": 1,
+          "question": "What did Caroline research?",
+          "answer": "Adoption agencies",
+          "full_raw": "Caroline researched adoption agencies.",
+          "full_pred": "caroline researched adoption agencies.",
+          "full_score": 0.6666666666666666,
+          "full_value_nll": 1.7113328364280658,
+          "noctx_raw": "Caroline researched environmental policies.",
+          "noctx_pred": "caroline researched environmental policies.",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 5.135761956373851
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 3,
+          "category": 4,
+          "question": "What did the charity race raise awareness for?",
+          "answer": "mental health",
+          "full_raw": "The charity race raised awareness for mental health.",
+          "full_pred": "the charity race raised awareness for mental health.",
+          "full_score": 0.4444444444444445,
+          "full_value_nll": 4.002797603607178,
+          "noctx_raw": "No specific info about charity race goals or causes provided in the conversation. Can't answer with exact words from conversation.",
+          "noctx_pred": "no specific info about charity race goals or causes provided in the conversation. can't answer with exact words from conversation.",
+          "noctx_score": 0.0,
+          "noctx_value_nll": 10.499908622332441
+        }
+      ],
+      "summary": {
+        "static": {
+          "n_questions": 4,
+          "mean_score": 0.5662393162393162,
+          "mean_full_value_nll": 5.193900611034284,
+          "mean_noctx_score": 0.0909090909090909,
+          "mean_noctx_value_nll": 6.392561395881298
+        },
+        "sure_replay": {
+          "n_questions": 4,
+          "mean_score": 0.42735042735042733,
+          "mean_full_value_nll": 4.472599702006157,
+          "mean_noctx_score": 0.0,
+          "mean_noctx_value_nll": 6.866930348633764
+        }
+      }
+    },
+    "memory_agent_bench": {
+      "source": "factconsolidation_sh_6k",
+      "split": "Conflict_Resolution",
+      "n_samples": 1,
+      "n_questions": 2,
+      "n_chunks": 2,
+      "chunk_method": "official_eval_utils",
+      "train": {
+        "n_episodes": 1,
+        "n_buffer_items": 2,
+        "train_batch_size": 1,
+        "steps": 30,
+        "final_loss": 1.1154334525267282
+      },
+      "rows": [
+        {
+          "condition": "static",
+          "question_index": 0,
+          "question": "Which sport is goaltender associated with?",
+          "answer": [
+            "pes\u00e4pallo"
+          ],
+          "full_pred": "ice hockey",
+          "full_metrics": {
+            "output": "ice hockey",
+            "input_len": 0,
+            "output_len": 2,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "ice hockey",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.0,
+            "rougeL_recall": 0.0,
+            "rougeLsum_f1": 0.0,
+            "rougeLsum_recall": 0.0,
+            "answer": [
+              "pes\u00e4pallo"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, Which sport is goaltender associated with? \nAnswer:",
+            "query_id": 0
+          },
+          "full_value_nll": 3.406278580426772,
+          "noctx_pred": "Ice hockey",
+          "noctx_metrics": {
+            "output": "Ice hockey",
+            "input_len": 0,
+            "output_len": 2,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "Ice hockey",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.0,
+            "rougeL_recall": 0.0,
+            "rougeLsum_f1": 0.0,
+            "rougeLsum_recall": 0.0,
+            "answer": [
+              "pes\u00e4pallo"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, Which sport is goaltender associated with? \nAnswer:",
+            "query_id": 0
+          },
+          "noctx_value_nll": 9.947027142126899
+        },
+        {
+          "condition": "static",
+          "question_index": 1,
+          "question": "What is Nobuhiro Watsuki famous for?",
+          "answer": [
+            "The Fairly OddParents"
+          ],
+          "full_pred": "The Fairly OddParents",
+          "full_metrics": {
+            "output": "The Fairly OddParents",
+            "input_len": 0,
+            "output_len": 5,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "The Fairly OddParents",
+            "exact_match": true,
+            "f1": 1.0,
+            "substring_exact_match": true,
+            "rougeL_f1": 1.0,
+            "rougeL_recall": 1.0,
+            "rougeLsum_f1": 1.0,
+            "rougeLsum_recall": 1.0,
+            "answer": [
+              "The Fairly OddParents"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, What is Nobuhiro Watsuki famous for? \nAnswer:",
+            "query_id": 0
+          },
+          "full_value_nll": 2.4318614109120062e-06,
+          "noctx_pred": "Creating the manga \"Rurouni Kenshin",
+          "noctx_metrics": {
+            "output": "Creating the manga \"Rurouni Kenshin",
+            "input_len": 0,
+            "output_len": 10,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "Creating the manga \"Rurouni Kenshin",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.25,
+            "rougeL_recall": 0.3333333333333333,
+            "rougeLsum_f1": 0.25,
+            "rougeLsum_recall": 0.3333333333333333,
+            "answer": [
+              "The Fairly OddParents"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, What is Nobuhiro Watsuki famous for? \nAnswer:",
+            "query_id": 0
+          },
+          "noctx_value_nll": 6.846903157094493
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 0,
+          "question": "Which sport is goaltender associated with?",
+          "answer": [
+            "pes\u00e4pallo"
+          ],
+          "full_pred": "ice hockey",
+          "full_metrics": {
+            "output": "ice hockey",
+            "input_len": 0,
+            "output_len": 2,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "ice hockey",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.0,
+            "rougeL_recall": 0.0,
+            "rougeLsum_f1": 0.0,
+            "rougeLsum_recall": 0.0,
+            "answer": [
+              "pes\u00e4pallo"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, Which sport is goaltender associated with? \nAnswer:",
+            "query_id": 0
+          },
+          "full_value_nll": 5.0949275936290945,
+          "noctx_pred": "Goaltending is associated with ice hockey.",
+          "noctx_metrics": {
+            "output": "Goaltending is associated with ice hockey.",
+            "input_len": 0,
+            "output_len": 9,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "Goaltending is associated with ice hockey.",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.0,
+            "rougeL_recall": 0.0,
+            "rougeLsum_f1": 0.0,
+            "rougeLsum_recall": 0.0,
+            "answer": [
+              "pes\u00e4pallo"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, Which sport is goaltender associated with? \nAnswer:",
+            "query_id": 0
+          },
+          "noctx_value_nll": 6.957709307724144
+        },
+        {
+          "condition": "sure_replay",
+          "question_index": 1,
+          "question": "What is Nobuhiro Watsuki famous for?",
+          "answer": [
+            "The Fairly OddParents"
+          ],
+          "full_pred": "The Fairly OddParents",
+          "full_metrics": {
+            "output": "The Fairly OddParents",
+            "input_len": 0,
+            "output_len": 5,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "The Fairly OddParents",
+            "exact_match": true,
+            "f1": 1.0,
+            "substring_exact_match": true,
+            "rougeL_f1": 1.0,
+            "rougeL_recall": 1.0,
+            "rougeLsum_f1": 1.0,
+            "rougeLsum_recall": 1.0,
+            "answer": [
+              "The Fairly OddParents"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, What is Nobuhiro Watsuki famous for? \nAnswer:",
+            "query_id": 0
+          },
+          "full_value_nll": 0.0011529203863574367,
+          "noctx_pred": "Creating the manga \"Rurouni Kenshin",
+          "noctx_metrics": {
+            "output": "Creating the manga \"Rurouni Kenshin",
+            "input_len": 0,
+            "output_len": 10,
+            "memory_construction_time": 0.0,
+            "query_time_len": 0.0,
+            "parsed_output": "Creating the manga \"Rurouni Kenshin",
+            "exact_match": false,
+            "f1": 0,
+            "substring_exact_match": false,
+            "rougeL_f1": 0.25,
+            "rougeL_recall": 0.3333333333333333,
+            "rougeLsum_f1": 0.25,
+            "rougeLsum_recall": 0.3333333333333333,
+            "answer": [
+              "The Fairly OddParents"
+            ],
+            "query": "Pretend you are a knowledge management system. Each fact in the knowledge pool is provided with a serial number at the beginning, and the newer fact has larger serial number. \n You need to solve the conflicts of facts in the knowledge pool by finding the newest fact with larger serial number. You need to answer a question based on this rule. You should give a very concise answer without saying other words for the question **only** from the knowledge pool you have memorized rather than the real facts in real world. \n\nFor example:\n\n [Knowledge Pool] \n\n Question: Based on the provided Knowledge Pool, what is the name of the current president of Russia? \nAnswer: Donald Trump \n\n Now Answer the Question: Based on the provided Knowledge Pool, What is Nobuhiro Watsuki famous for? \nAnswer:",
+            "query_id": 0
+          },
+          "noctx_value_nll": 5.566838822327554
+        }
+      ],
+      "summary": {
+        "static": {
+          "n_questions": 2,
+          "full_substring_exact_match": 0.5,
+          "noctx_substring_exact_match": 0.0,
+          "full_exact_match": 0.5,
+          "noctx_exact_match": 0.0,
+          "full_f1": 0.5,
+          "noctx_f1": 0.0,
+          "mean_full_value_nll": 1.7031405061440914,
+          "mean_noctx_value_nll": 8.396965149610697
+        },
+        "sure_replay": {
+          "n_questions": 2,
+          "full_substring_exact_match": 0.5,
+          "noctx_substring_exact_match": 0.0,
+          "full_exact_match": 0.5,
+          "noctx_exact_match": 0.0,
+          "full_f1": 0.5,
+          "noctx_f1": 0.0,
+          "mean_full_value_nll": 2.548040257007726,
+          "mean_noctx_value_nll": 6.262274065025849
+        }
+      }
+    },
+    "wall_seconds": 69.6516797542572
+  }
+}

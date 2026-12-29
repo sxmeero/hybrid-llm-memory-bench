@@ -1,0 +1,175 @@
+{
+  "run_id": "afac6db14794",
+  "model_id": "Qwen/Qwen3.5-4B",
+  "model_class": "Qwen3_5ForCausalLM",
+  "transformers_version": "5.27.1",
+  "torch_version": "2.16.0+cu132",
+  "gpu": "NVIDIA L40S",
+  "config": {
+    "prompt_tokens": 1024,
+    "long_prompt_tokens": 4096,
+    "continuation_tokens": 64,
+    "greedy_steps": 8,
+    "kv_bits": 4,
+    "kv_group_size": 64,
+    "residual_length": 128,
+    "variants": {
+      "default": "bf16 KV + fp32 recurrent state (transformers default hybrid cache)",
+      "int4_kv_bf16_state": "4-bit packed KV + bf16 recurrent state",
+      "int4_kv_int8_state_ef": "4-bit packed KV + int8 recurrent state + int8 error feedback",
+      "int4_kv_int8_state_noef": "4-bit packed KV + int8 recurrent state (no error feedback)"
+    }
+  },
+  "resident_weight_bytes": 8512194560,
+  "results": {
+    "default": {
+      "variant": "default",
+      "greedy_token_ids": [
+        3274,
+        13016,
+        321,
+        4478,
+        13,
+        357,
+        27502,
+        369
+      ],
+      "greedy_text": " task accuracy and speed. A benchmark is",
+      "continuation_mean_nll": 0.008460789887749343,
+      "cache_bytes_at_prompt": {
+        "total_bytes": 85459136,
+        "attention_kv_bytes": 33554432,
+        "recurrent_state_bytes": 50331648,
+        "conv_state_bytes": 1572864,
+        "other_bytes": 192,
+        "n_cache_layers": 32,
+        "n_attention_layers": 8,
+        "n_linear_layers": 24,
+        "dtype_bytes": {
+          "torch.bfloat16": 35127296,
+          "torch.float32": 50331648,
+          "torch.int64": 192
+        }
+      },
+      "cache_bytes_at_long_prompt": {
+        "total_bytes": 186122432,
+        "attention_kv_bytes": 134217728,
+        "recurrent_state_bytes": 50331648,
+        "conv_state_bytes": 1572864,
+        "other_bytes": 192,
+        "n_cache_layers": 32,
+        "n_attention_layers": 8,
+        "n_linear_layers": 24,
+        "dtype_bytes": {
+          "torch.bfloat16": 135790592,
+          "torch.float32": 50331648,
+          "torch.int64": 192
+        }
+      },
+      "greedy_match_vs_default": 1.0
+    },
+    "int4_kv_bf16_state": {
+      "variant": "int4_kv_bf16_state",
+      "greedy_token_ids": [
+        3274,
+        13016,
+        321,
+        4478,
+        13,
+        357,
+        27502,
+        369
+      ],
+      "greedy_text": " task accuracy and speed. A benchmark is",
+      "continuation_mean_nll": 0.008222134175412066,
+      "cache_bytes_at_prompt": {
+        "attention_kv_quantized_bytes": 8388608,
+        "attention_kv_scale_bytes": 1048576,
+        "attention_kv_residual_bytes": 0,
+        "recurrent_state_bytes": 25165824,
+        "conv_state_bytes": 1572864,
+        "unclassified_layers": 0,
+        "total_bytes": 36175872
+      },
+      "cache_bytes_at_long_prompt": {
+        "attention_kv_quantized_bytes": 33554432,
+        "attention_kv_scale_bytes": 4194304,
+        "attention_kv_residual_bytes": 0,
+        "recurrent_state_bytes": 25165824,
+        "conv_state_bytes": 1572864,
+        "unclassified_layers": 0,
+        "total_bytes": 64487424
+      },
+      "greedy_match_vs_default": 1.0
+    },
+    "int4_kv_int8_state_ef": {
+      "variant": "int4_kv_int8_state_ef",
+      "greedy_token_ids": [
+        3274,
+        13016,
+        321,
+        4478,
+        13,
+        357,
+        27502,
+        369
+      ],
+      "greedy_text": " task accuracy and speed. A benchmark is",
+      "continuation_mean_nll": 0.060490857810549414,
+      "cache_bytes_at_prompt": {
+        "attention_kv_quantized_bytes": 8388608,
+        "attention_kv_scale_bytes": 1048576,
+        "attention_kv_residual_bytes": 0,
+        "recurrent_state_bytes": 25166016,
+        "conv_state_bytes": 1572864,
+        "unclassified_layers": 0,
+        "total_bytes": 36176064
+      },
+      "cache_bytes_at_long_prompt": {
+        "attention_kv_quantized_bytes": 33554432,
+        "attention_kv_scale_bytes": 4194304,
+        "attention_kv_residual_bytes": 0,
+        "recurrent_state_bytes": 25166016,
+        "conv_state_bytes": 1572864,
+        "unclassified_layers": 0,
+        "total_bytes": 64487616
+      },
+      "greedy_match_vs_default": 1.0
+    },
+    "int4_kv_int8_state_noef": {
+      "variant": "int4_kv_int8_state_noef",
+      "greedy_token_ids": [
+        3274,
+        13016,
+        321,
+        4478,
+        13,
+        357,
+        27502,
+        369
+      ],
+      "greedy_text": " task accuracy and speed. A benchmark is",
+      "continuation_mean_nll": 0.0653012286138619,
+      "cache_bytes_at_prompt": {
+        "attention_kv_quantized_bytes": 8388608,
+        "attention_kv_scale_bytes": 1048576,
+        "attention_kv_residual_bytes": 0,
+        "recurrent_state_bytes": 12583008,
+        "conv_state_bytes": 1572864,
+        "unclassified_layers": 0,
+        "total_bytes": 23593056
+      },
+      "cache_bytes_at_long_prompt": {
+        "attention_kv_quantized_bytes": 33554432,
+        "attention_kv_scale_bytes": 4194304,
+        "attention_kv_residual_bytes": 0,
+        "recurrent_state_bytes": 12583008,
+        "conv_state_bytes": 1572864,
+        "unclassified_layers": 0,
+        "total_bytes": 51904608
+      },
+      "greedy_match_vs_default": 1.0
+    }
+  },
+  "wall_seconds": 20.18724822998047
+}

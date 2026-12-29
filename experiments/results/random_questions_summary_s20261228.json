@@ -1,0 +1,389 @@
+{
+  "seed": 20261228,
+  "models": {
+    "qwen35_bf16": {
+      "label": "Qwen3.5-4B bf16 (baseline)",
+      "model_id": "Qwen/Qwen3.5-4B",
+      "quantization": "none",
+      "kv_cache_dtype": "auto",
+      "size": "full weight (~8.5 GB)",
+      "backend": "vllm",
+      "passed": 15,
+      "n": 20,
+      "accuracy": 0.75,
+      "by_category": {
+        "code": {
+          "n": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        },
+        "honesty": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "instruction_following": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "knowledge": {
+          "n": 3,
+          "correct": 3,
+          "accuracy": 1.0
+        },
+        "logic": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "long_context": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "math": {
+          "n": 3,
+          "correct": 2,
+          "accuracy": 0.6666666666666666
+        },
+        "multilingual": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "structured_output": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "summarization": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        }
+      },
+      "wall_seconds": 194.80918622016907
+    },
+    "nemotron3_nano_4b_bf16": {
+      "label": "NVIDIA Nemotron 3 Nano 4B BF16 (baseline)",
+      "model_id": "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
+      "quantization": "none",
+      "kv_cache_dtype": "auto",
+      "size": "full weight (~8 GB)",
+      "backend": "vllm",
+      "passed": 15,
+      "n": 20,
+      "accuracy": 0.75,
+      "by_category": {
+        "code": {
+          "n": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        },
+        "honesty": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "instruction_following": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "knowledge": {
+          "n": 3,
+          "correct": 3,
+          "accuracy": 1.0
+        },
+        "logic": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "long_context": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "math": {
+          "n": 3,
+          "correct": 2,
+          "accuracy": 0.6666666666666666
+        },
+        "multilingual": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "structured_output": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "summarization": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        }
+      },
+      "wall_seconds": 228.07689261436462
+    },
+    "qwen35_nf4": {
+      "label": "Qwen3.5-4B NF4 (ours)",
+      "model_id": "Qwen/Qwen3.5-4B",
+      "quantization": "bitsandbytes",
+      "kv_cache_dtype": "auto",
+      "size": "~3.3 GB resident",
+      "backend": "hf_transformers",
+      "passed": 14,
+      "n": 20,
+      "accuracy": 0.7,
+      "by_category": {
+        "code": {
+          "n": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        },
+        "honesty": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "instruction_following": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "knowledge": {
+          "n": 3,
+          "correct": 3,
+          "accuracy": 1.0
+        },
+        "logic": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "long_context": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "math": {
+          "n": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        },
+        "multilingual": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "structured_output": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "summarization": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        }
+      },
+      "wall_seconds": 18.13775634765625
+    },
+    "qwen35_quanttrio_awq": {
+      "label": "Qwen3.5-4B QuantTrio AWQ + fp8 KV (ours)",
+      "model_id": "QuantTrio/Qwen3.5-4B-AWQ",
+      "quantization": "none",
+      "kv_cache_dtype": "fp8",
+      "size": "~3.3 GB resident",
+      "backend": "vllm",
+      "passed": 14,
+      "n": 20,
+      "accuracy": 0.7,
+      "by_category": {
+        "code": {
+          "n": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        },
+        "honesty": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "instruction_following": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "knowledge": {
+          "n": 3,
+          "correct": 3,
+          "accuracy": 1.0
+        },
+        "logic": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "long_context": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "math": {
+          "n": 3,
+          "correct": 2,
+          "accuracy": 0.6666666666666666
+        },
+        "multilingual": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "structured_output": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "summarization": {
+          "n": 2,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "wall_seconds": 264.0558261871338
+    },
+    "qwen35_hobforge_fp8": {
+      "label": "Qwen3.5-4B Hob-forge FP8 + fp8 KV (ours)",
+      "model_id": "Hob-forge/Qwen3.5-4B-FP8",
+      "quantization": "none",
+      "kv_cache_dtype": "fp8",
+      "size": "5.65 GB on disk",
+      "backend": "vllm",
+      "passed": 15,
+      "n": 20,
+      "accuracy": 0.75,
+      "by_category": {
+        "code": {
+          "n": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        },
+        "honesty": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "instruction_following": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "knowledge": {
+          "n": 3,
+          "correct": 3,
+          "accuracy": 1.0
+        },
+        "logic": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "long_context": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "math": {
+          "n": 3,
+          "correct": 2,
+          "accuracy": 0.6666666666666666
+        },
+        "multilingual": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "structured_output": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "summarization": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        }
+      },
+      "wall_seconds": 225.59566736221313
+    },
+    "granite_h_micro_fp8": {
+      "label": "Granite 4.0-h-micro FP8 + fp8 KV (ours)",
+      "model_id": "ibm-granite/granite-4.0-h-micro",
+      "quantization": "fp8",
+      "kv_cache_dtype": "fp8",
+      "size": "~3.2 GB resident",
+      "backend": "vllm",
+      "passed": 12,
+      "n": 20,
+      "accuracy": 0.6,
+      "by_category": {
+        "code": {
+          "n": 3,
+          "correct": 1,
+          "accuracy": 0.3333333333333333
+        },
+        "honesty": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "instruction_following": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "knowledge": {
+          "n": 3,
+          "correct": 3,
+          "accuracy": 1.0
+        },
+        "logic": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        },
+        "long_context": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        "math": {
+          "n": 3,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "multilingual": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "structured_output": {
+          "n": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        "summarization": {
+          "n": 2,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "wall_seconds": 214.7704176902771
+    }
+  }
+}

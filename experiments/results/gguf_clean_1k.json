@@ -1,0 +1,6 @@
+{
+  "granite_ud_q4_k_xl": {"load_hwm_mb": 3231.0, "peak_1k_hwm_mb": 3442.2, "prompt_tokens": 1044, "prefill_tok_s": 33.63},
+  "qwen35_q4_k_m": {"load_hwm_mb": 4185.1, "peak_1k_hwm_mb": 4339.0, "prompt_tokens": 1044, "prefill_tok_s": 26.56},
+  "nemotron3_nano_4b_q4_k_m": {"load_hwm_mb": 3417.5, "peak_1k_hwm_mb": 3688.7, "prompt_tokens": 1045, "prefill_tok_s": 17.39},
+  "minicpm5_2b_q4_k_m": {"load_hwm_mb": 2624.5, "peak_1k_hwm_mb": 2666.7, "prompt_tokens": 1058, "prefill_tok_s": 44.07}
+}

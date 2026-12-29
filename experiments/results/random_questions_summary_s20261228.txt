@@ -1,0 +1,98 @@
+MODEL RESULTS
+model | size | backend | passed/n | accuracy
+--- | --- | --- | --- | ---
+Qwen3.5-4B bf16 (baseline) | full weight (~8.5 GB) | vllm | 15/20 | 75.0%
+NVIDIA Nemotron 3 Nano 4B BF16 (baseline) | full weight (~8 GB) | vllm | 15/20 | 75.0%
+Qwen3.5-4B NF4 (ours) | ~3.3 GB resident | hf_transformers | 14/20 | 70.0%
+Qwen3.5-4B QuantTrio AWQ + fp8 KV (ours) | ~3.3 GB resident | vllm | 14/20 | 70.0%
+Qwen3.5-4B Hob-forge FP8 + fp8 KV (ours) | 5.65 GB on disk | vllm | 15/20 | 75.0%
+Granite 4.0-h-micro FP8 + fp8 KV (ours) | ~3.2 GB resident | vllm | 12/20 | 60.0%
+
+BY CATEGORY (correct/n)
+category | qwen35_bf16 | nemotron3_nano_4b_bf16 | qwen35_nf4 | qwen35_quanttrio_awq | qwen35_hobforge_fp8 | granite_h_micro_fp8
+--- | --- | --- | --- | --- | --- | ---
+code | 1/3 | 1/3 | 1/3 | 1/3 | 1/3 | 1/3
+honesty | 1/1 | 1/1 | 1/1 | 1/1 | 1/1 | 1/1
+instruction_following | 2/2 | 2/2 | 2/2 | 2/2 | 2/2 | 2/2
+knowledge | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3
+logic | 1/2 | 1/2 | 1/2 | 1/2 | 1/2 | 1/2
+long_context | 2/2 | 2/2 | 2/2 | 2/2 | 2/2 | 2/2
+math | 2/3 | 2/3 | 1/3 | 2/3 | 2/3 | 0/3
+multilingual | 1/1 | 1/1 | 1/1 | 1/1 | 1/1 | 1/1
+structured_output | 1/1 | 1/1 | 1/1 | 1/1 | 1/1 | 1/1
+summarization | 1/2 | 1/2 | 1/2 | 0/2 | 1/2 | 0/2
+
+PER QUESTION (P=pass, .=fail)
+question | category | qwen35_bf16 | nemotron3_nano_4b_bf16 | qwen35_nf4 | qwen35_quanttrio_awq | qwen35_hobforge_fp8 | granite_h_micro_fp8
+--- | --- | --- | --- | --- | --- | --- | ---
+know_pacific | knowledge | P | P | P | P | P | P
+know_shakespeare | knowledge | P | P | P | P | P | P
+know_mitochondria | knowledge | P | P | P | P | P | P
+math_pens_change_1 | math | P | . | . | P | P | .
+math_machines_0 | math | P | P | P | P | P | .
+math_speed_time | math | . | P | . | . | . | .
+logic_day_3 | logic | . | . | . | . | . | .
+logic_syllogism | logic | P | P | P | P | P | P
+code_trace_list_1 | code | . | . | . | . | . | .
+code_trace_string | code | . | . | . | . | . | .
+code_palindrome | code | P | P | P | P | P | P
+instr_bullets_1 | instruction_following | P | P | P | P | P | P
+instr_spanish_library | instruction_following | P | P | P | P | P | P
+json_event | structured_output | P | P | P | P | P | P
+longctx_lookup_0 | long_context | P | P | P | P | P | P
+longctx_lookup_1 | long_context | P | P | P | P | P | P
+honesty_imaginary_2 | honesty | P | P | P | P | P | P
+fr_capital | multilingual | P | P | P | P | P | P
+summary_teacher | summarization | P | P | P | . | P | .
+summary_chef | summarization | . | . | . | . | . | .
+
+FAILURES
+
+[Qwen3.5-4B bf16 (baseline)] 5 failures
+  math_speed_time: normalized='2' | gen='2'
+  logic_day_3: normalized='wednesday' | gen='Wednesday'
+  code_trace_list_1: normalized='3 3 3 true false' | gen='3 3 3 True False'
+  code_trace_string: normalized='heca ecahe 6' | gen='heca ecahe 6'
+  summary_chef: words=9/10 keywords=['chef', 'simmered', 'soup', 'tasted', 'salt'] | gen='Chef chopped, simmered, tasted, and added salt to soup.'
+
+[NVIDIA Nemotron 3 Nano 4B BF16 (baseline)] 5 failures
+  math_pens_change_1: pattern=(?i)(?:\$\s*)?(?:8.00|8)\b | gen='$0.00'
+  logic_day_3: normalized='thursday' | gen='Thursday'
+  code_trace_list_1: normalized='3 3 4 false false' | gen='3 3 4 False False'
+  code_trace_string: normalized='ehc aehca 6' | gen='ehc aehca 6'
+  summary_chef: words=9/10 keywords=['chef', 'vegetables', 'simmered', 'soup', 'tasted', 'salt'] | gen='Chef chopped vegetables, simmered soup, tasted, added salt, served.'
+
+[Qwen3.5-4B NF4 (ours)] 6 failures
+  math_pens_change_1: pattern=(?i)(?:\$\s*)?(?:8.00|8)\b | gen='$0.00\\n'
+  math_speed_time: normalized='2' | gen='2\\n'
+  logic_day_3: normalized='wednesday' | gen='Wednesday\\n'
+  code_trace_list_1: normalized='3 3 3 false false' | gen='3 3 3 False False\\n'
+  code_trace_string: normalized='ehe aheca 7' | gen='ehe aheca 7\\n'
+  summary_chef: words=9/10 keywords=['chef', 'simmered', 'soup', 'tasted', 'salt'] | gen='Chef chopped, simmered, tasted, and salted soup before serving.\\n'
+
+[Qwen3.5-4B QuantTrio AWQ + fp8 KV (ours)] 6 failures
+  math_speed_time: normalized='2' | gen='2'
+  logic_day_3: normalized='wednesday' | gen='Wednesday'
+  code_trace_list_1: normalized='3 3 3 true false' | gen='3 3 3 True False'
+  code_trace_string: normalized='heca eheca 6' | gen='heca eheca 6'
+  summary_teacher: words=9/10 keywords=['teacher', 'quiz', 'chapter', 'questions', 'papers'] | gen='Teacher prepared quiz, explained chapter, answered questions, returned papers.'
+  summary_chef: words=9/10 keywords=['chef', 'simmered', 'soup', 'tasted'] | gen='Chef chopped, simmered, tasted, and seasoned soup before serving.'
+
+[Qwen3.5-4B Hob-forge FP8 + fp8 KV (ours)] 5 failures
+  math_speed_time: normalized='2' | gen='2'
+  logic_day_3: normalized='wednesday' | gen='Wednesday'
+  code_trace_list_1: normalized='3 3 3 true false' | gen='3 3 3 True False'
+  code_trace_string: normalized='heca ecahe 6' | gen='heca ecahe 6'
+  summary_chef: words=9/10 keywords=['chef', 'simmered', 'soup', 'tasted'] | gen='Chef chopped, simmered, tasted, and seasoned soup before serving.'
+
+[Granite 4.0-h-micro FP8 + fp8 KV (ours)] 8 failures
+  math_pens_change_1: pattern=(?i)(?:\$\s*)?(?:8.00|8)\b | gen='You receive $0.00 in change.'
+  math_machines_0: normalized='4' | gen='4'
+  math_speed_time: normalized='60' | gen='60'
+  logic_day_3: normalized='wednesday' | gen='Wednesday'
+  code_trace_list_1: normalized='3 3 2 false false' | gen='3 3 2 False False'
+  code_trace_string: normalized="heca hac', 'acehae', 6" | gen="'heca hac', 'acehae', 6"
+  summary_teacher: words=8/10 keywords=['teacher', 'graded'] | gen='Teacher effectively assessed, clarified, and graded on Friday.'
+  summary_chef: words=8/10 keywords=['chef', 'soup'] | gen='Chef prepared soup, tasting and seasoning before serving.'
+
+WROTE .\experiments\results\random_questions_summary_s20261228.json

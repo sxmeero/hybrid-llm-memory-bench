@@ -1,0 +1,45 @@
+# Python / env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model weights / checkpoints / datasets (never commit)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+*.h5
+*.msgpack
+*.parquet
+*.arrow
+*.feather
+data/
+datasets/
+checkpoints/
+weights/
+
+# Scratch / logs
+experiments/tmp/
+experiments/*.log
+wandb/
+mlruns/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

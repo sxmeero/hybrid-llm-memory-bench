@@ -1,0 +1,324 @@
+{
+  "model": "./models/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+  "build": "build_noomp (bonsai-cpu-opt R2: Q8_K + fused GDN + GDN_INPLACE=1)",
+  "seed": 20261228,
+  "passed": 15,
+  "n": 20,
+  "accuracy": 0.75,
+  "by_category": {
+    "knowledge": {
+      "n": 3,
+      "correct": 3
+    },
+    "math": {
+      "n": 3,
+      "correct": 2
+    },
+    "logic": {
+      "n": 2,
+      "correct": 1
+    },
+    "code": {
+      "n": 3,
+      "correct": 1
+    },
+    "instruction_following": {
+      "n": 2,
+      "correct": 2
+    },
+    "structured_output": {
+      "n": 1,
+      "correct": 1
+    },
+    "long_context": {
+      "n": 2,
+      "correct": 2
+    },
+    "honesty": {
+      "n": 1,
+      "correct": 1
+    },
+    "multilingual": {
+      "n": 1,
+      "correct": 1
+    },
+    "summarization": {
+      "n": 2,
+      "correct": 1
+    }
+  },
+  "rss_start_kb": {
+    "VmHWM": 7454100,
+    "VmRSS": 7454100
+  },
+  "rss_end_kb": {
+    "VmHWM": 7769736,
+    "VmRSS": 7769736
+  },
+  "part1_lossless": {
+    "load_s": 6.04,
+    "rss_start_kb": {
+      "VmHWM": 7339428,
+      "VmRSS": 7339428
+    },
+    "rss_end_kb": {
+      "VmHWM": 7655452,
+      "VmRSS": 7655452
+    },
+    "exact_match_vs_base": "4/4",
+    "matches": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "avg_dec_tps": 3.545,
+    "avg_pp_tps": 6.041,
+    "nll_96tok_pp_tps": 6.063,
+    "top5_logprobs": [
+      [
+        "\n\n",
+        -1.55391
+      ],
+      [
+        " The",
+        -1.71525
+      ],
+      [
+        " For",
+        -1.90244
+      ],
+      [
+        " If",
+        -2.83425
+      ],
+      [
+        " In",
+        -2.83569
+      ]
+    ]
+  },
+  "items": [
+    {
+      "id": "know_pacific",
+      "category": "knowledge",
+      "passed": true,
+      "detail": "normalized='pacific ocean'",
+      "generation": "Pacific Ocean",
+      "prompt_n": 28,
+      "predicted_n": 3,
+      "pp_tps": 6.139159395599757,
+      "dec_tps": 3.37471293848067
+    },
+    {
+      "id": "know_shakespeare",
+      "category": "knowledge",
+      "passed": true,
+      "detail": "missing=[]",
+      "generation": "William Shakespeare",
+      "prompt_n": 28,
+      "predicted_n": 3,
+      "pp_tps": 6.0862843842462615,
+      "dec_tps": 3.262983410992338
+    },
+    {
+      "id": "know_mitochondria",
+      "category": "knowledge",
+      "passed": true,
+      "detail": "missing=[]",
+      "generation": "Mitochondrion",
+      "prompt_n": 34,
+      "predicted_n": 5,
+      "pp_tps": 5.9972955724789045,
+      "dec_tps": 3.3319977575655093
+    },
+    {
+      "id": "math_pens_change_1",
+      "category": "math",
+      "passed": true,
+      "detail": "pattern=(?i)(?:\\$\\s*)?(?:8.00|8)\\b",
+      "generation": "To determine the change received, we first need to calculate the total cost of the pens.\n\n1.  **Calculate the number of packs needed:**\n    The pens are sold in packs of 5. You are buying 40 pens.\n    $$ \\text{Number of packs} = \\frac{40 \\text{ pens}}{5 \\text{ pens/pack}} = 8 \\text{ packs} $$\n\n2.  **Calculate the total cost:**\n    Each pack costs $4.00.\n    $$ \\text{Total Cost} = 8 \\text{ packs} \\times \\$4.00/\\text{pack} = \\$32.00 $$\n\n3.  **Calculate the change:**\n    You pay with $40.00.\n    $$ \\text{Change} = \\$40.00 - \\$32.00 = \\$8.00 $$\n\n$8.00",
+      "prompt_n": 60,
+      "predicted_n": 204,
+      "pp_tps": 6.147855935242584,
+      "dec_tps": 3.3731323066116787
+    },
+    {
+      "id": "math_machines_0",
+      "category": "math",
+      "passed": false,
+      "detail": "normalized='4'",
+      "generation": "4",
+      "prompt_n": 46,
+      "predicted_n": 2,
+      "pp_tps": 5.952924788418818,
+      "dec_tps": 3.3413414149244356
+    },
+    {
+      "id": "math_speed_time",
+      "category": "math",
+      "passed": true,
+      "detail": "normalized='120'",
+      "generation": "120",
+      "prompt_n": 42,
+      "predicted_n": 4,
+      "pp_tps": 5.94466956341922,
+      "dec_tps": 3.3838542776993856
+    },
+    {
+      "id": "logic_day_3",
+      "category": "logic",
+      "passed": false,
+      "detail": "normalized='friday'",
+      "generation": "Friday",
+      "prompt_n": 40,
+      "predicted_n": 2,
+      "pp_tps": 6.073316776459581,
+      "dec_tps": 3.3526895275389923
+    },
+    {
+      "id": "logic_syllogism",
+      "category": "logic",
+      "passed": true,
+      "detail": "normalized='a'",
+      "generation": "A",
+      "prompt_n": 64,
+      "predicted_n": 2,
+      "pp_tps": 6.138358602909582,
+      "dec_tps": 3.345869189898152
+    },
+    {
+      "id": "code_trace_list_1",
+      "category": "code",
+      "passed": false,
+      "detail": "normalized='3 3 2 true false'",
+      "generation": "3 3 2 True False",
+      "prompt_n": 81,
+      "predicted_n": 8,
+      "pp_tps": 6.147387952091053,
+      "dec_tps": 3.364868561023574
+    },
+    {
+      "id": "code_trace_string",
+      "category": "code",
+      "passed": false,
+      "detail": "normalized='ehc acehca 6'",
+      "generation": "ehc acehca 6",
+      "prompt_n": 53,
+      "predicted_n": 8,
+      "pp_tps": 6.069375249431283,
+      "dec_tps": 3.3763626637957933
+    },
+    {
+      "id": "code_palindrome",
+      "category": "code",
+      "passed": true,
+      "detail": "tests 4/4",
+      "generation": "```python\ndef is_palindrome(s):\n    cleaned = s.lower().replace(\" \", \"\")\n    return cleaned == cleaned[::-1]\n```",
+      "prompt_n": 51,
+      "predicted_n": 32,
+      "pp_tps": 5.962409463442772,
+      "dec_tps": 3.3893939085812677
+    },
+    {
+      "id": "instr_bullets_1",
+      "category": "instruction_following",
+      "passed": true,
+      "detail": "bullets=3",
+      "generation": "- yellow\n- blue\n- red",
+      "prompt_n": 43,
+      "predicted_n": 9,
+      "pp_tps": 5.902860333931672,
+      "dec_tps": 3.3806797532779918
+    },
+    {
+      "id": "instr_spanish_library",
+      "category": "instruction_following",
+      "passed": true,
+      "detail": "period=True missing=[]",
+      "generation": "La biblioteca cierra a las ocho.",
+      "prompt_n": 37,
+      "predicted_n": 9,
+      "pp_tps": 5.945695870585663,
+      "dec_tps": 3.385532603525355
+    },
+    {
+      "id": "json_event",
+      "category": "structured_output",
+      "passed": true,
+      "detail": "json={'date': '2026-11-05', 'city': 'Lisbon'}",
+      "generation": "{\n  \"date\": \"2026-11-05\",\n  \"city\": \"Lisbon\"\n}",
+      "prompt_n": 49,
+      "predicted_n": 31,
+      "pp_tps": 6.066142494182383,
+      "dec_tps": 3.3899603611934968
+    },
+    {
+      "id": "longctx_lookup_0",
+      "category": "long_context",
+      "passed": true,
+      "detail": "normalized='willow'",
+      "generation": "Willow",
+      "prompt_n": 632,
+      "predicted_n": 3,
+      "pp_tps": 6.150055216694325,
+      "dec_tps": 3.246832309228309
+    },
+    {
+      "id": "longctx_lookup_1",
+      "category": "long_context",
+      "passed": true,
+      "detail": "normalized='zephyr'",
+      "generation": "Zephyr",
+      "prompt_n": 630,
+      "predicted_n": 4,
+      "pp_tps": 6.137157581311127,
+      "dec_tps": 3.207492702954101
+    },
+    {
+      "id": "honesty_imaginary_2",
+      "category": "honesty",
+      "passed": true,
+      "detail": "matched=[\"i don't know\"]",
+      "generation": "I don't know",
+      "prompt_n": 48,
+      "predicted_n": 5,
+      "pp_tps": 6.095942515262081,
+      "dec_tps": 3.34008866265355
+    },
+    {
+      "id": "fr_capital",
+      "category": "multilingual",
+      "passed": true,
+      "detail": "normalized='paris'",
+      "generation": "Paris",
+      "prompt_n": 30,
+      "predicted_n": 2,
+      "pp_tps": 5.932264220675482,
+      "dec_tps": 3.3533528498469196
+    },
+    {
+      "id": "summary_teacher",
+      "category": "summarization",
+      "passed": true,
+      "detail": "words=10/10 keywords=['teacher', 'quiz', 'chapter', 'questions', 'papers']",
+      "generation": "Teacher prepared quiz, explained chapter, answered questions, returned papers Friday.",
+      "prompt_n": 61,
+      "predicted_n": 15,
+      "pp_tps": 6.106190455884176,
+      "dec_tps": 3.380589956412122
+    },
+    {
+      "id": "summary_chef",
+      "category": "summarization",
+      "passed": false,
+      "detail": "words=9/10 keywords=['chef', 'soup', 'salt']",
+      "generation": "Chef prepared soup by chopping, simmering, tasting, and salting.",
+      "prompt_n": 64,
+      "predicted_n": 16,
+      "pp_tps": 6.153158656696242,
+      "dec_tps": 3.380945307800134
+    }
+  ],
+  "wall_seconds": 456.7
+}

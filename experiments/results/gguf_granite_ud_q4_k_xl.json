@@ -1,0 +1,288 @@
+{
+  "model": "./models/granite-4.0-h-micro-UD-Q4_K_XL.gguf",
+  "ctx": 4096,
+  "threads": 4,
+  "seed": 0,
+  "config": {
+    "mmlu_n": 30,
+    "gsm8k_n": 5,
+    "gsm8k_max_new": 1024,
+    "recall_length": 1024,
+    "recall_probes": 2
+  },
+  "load_seconds": 2.026839256286621,
+  "peak_rss_mb": 10539.3828125,
+  "results": {
+    "mmlu_pro": {
+      "n": 30,
+      "accuracy": 0.13333333333333333,
+      "missing_letter_scores": 0,
+      "scoring": "logprob",
+      "seconds": 233.9116456839256,
+      "items": [
+        {
+          "id": 740,
+          "answer": "J",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": 1292,
+          "answer": "H",
+          "pred": "D",
+          "correct": false
+        },
+        {
+          "id": 1646,
+          "answer": "I",
+          "pred": "H",
+          "correct": false
+        },
+        {
+          "id": 1712,
+          "answer": "E",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": 2382,
+          "answer": "D",
+          "pred": "J",
+          "correct": false
+        },
+        {
+          "id": 2390,
+          "answer": "H",
+          "pred": "C",
+          "correct": false
+        },
+        {
+          "id": 2510,
+          "answer": "G",
+          "pred": "D",
+          "correct": false
+        },
+        {
+          "id": 3700,
+          "answer": "B",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": 4231,
+          "answer": "E",
+          "pred": "J",
+          "correct": false
+        },
+        {
+          "id": 4369,
+          "answer": "I",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": 4749,
+          "answer": "H",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": 5111,
+          "answer": "B",
+          "pred": "I",
+          "correct": false
+        },
+        {
+          "id": 5223,
+          "answer": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": 5557,
+          "answer": "D",
+          "pred": "E",
+          "correct": false
+        },
+        {
+          "id": 6026,
+          "answer": "A",
+          "pred": "C",
+          "correct": false
+        },
+        {
+          "id": 6475,
+          "answer": "F",
+          "pred": "I",
+          "correct": false
+        },
+        {
+          "id": 6800,
+          "answer": "H",
+          "pred": "C",
+          "correct": false
+        },
+        {
+          "id": 7059,
+          "answer": "I",
+          "pred": "H",
+          "correct": false
+        },
+        {
+          "id": 7918,
+          "answer": "H",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": 7991,
+          "answer": "B",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": 8145,
+          "answer": "I",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": 8455,
+          "answer": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": 8563,
+          "answer": "G",
+          "pred": "C",
+          "correct": false
+        },
+        {
+          "id": 8913,
+          "answer": "E",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": 9748,
+          "answer": "I",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": 10055,
+          "answer": "F",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": 10333,
+          "answer": "C",
+          "pred": "C",
+          "correct": true
+        },
+        {
+          "id": 11429,
+          "answer": "J",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": 11777,
+          "answer": "H",
+          "pred": "G",
+          "correct": false
+        },
+        {
+          "id": 12182,
+          "answer": "B",
+          "pred": "B",
+          "correct": true
+        }
+      ]
+    },
+    "gsm8k": {
+      "n": 5,
+      "accuracy": 0.6,
+      "n_truncated": 0,
+      "max_new_tokens": 1024,
+      "seconds": 105.1885964490939,
+      "items": [
+        {
+          "question": "Grace weighs 125 pounds. Alex weighs 2 pounds less than 4 times what Grace weighs. What are their combined weights in pounds?",
+          "gold": 623.0,
+          "pred": 623.0,
+          "correct": true,
+          "truncated": false,
+          "generation": "Step 1: Determine Alex's weight. Alex weighs 2 pounds less than 4 times Grace's weight. Grace weighs 125 pounds. So, 4 times Grace's weight is 4 * 125 = 500 pounds. Therefore, Alex weighs 500 - 2 = 498 pounds.\n\nStep 2: Calculate their combi"
+        },
+        {
+          "question": "After tracking his workout routine for 8 weeks, Josh discovered that he had spent 4 hours working out every week except on some occasions. At one point, he spent 5 hours each for t",
+          "gold": 36.0,
+          "pred": 40.0,
+          "correct": false,
+          "truncated": false,
+          "generation": "Let's break down the information given:\n\n1. For 6 of the 8 weeks, Josh worked out for 4 hours each week. So, 6 weeks * 4 hours/week = 24 hours.\n2. For two consecutive weeks, he worked out for 5 hours each week. So, 2 weeks * 5 hours/week = "
+        },
+        {
+          "question": "John is raising money for a school trip. He has applied for help from the school, which has decided to cover half the cost of the trip. How much money is John missing if he has $50",
+          "gold": 100.0,
+          "pred": 250.0,
+          "correct": false,
+          "truncated": false,
+          "generation": "Step 1: Identify the total cost of the trip, which is $300.\nStep 2: Identify the amount of money John has, which is $50.\nStep 3: Calculate the amount of money John is missing by subtracting the amount he has from the total cost of the trip."
+        },
+        {
+          "question": "Claire earns 1 girl scout badge every month.  It takes Amber twice as long to earn a badge than Claire.  Wendy earns three times the amount of badges as Claire in the same time fra",
+          "gold": 30.0,
+          "pred": 30.0,
+          "correct": true,
+          "truncated": false,
+          "generation": "Let's break down the problem step by step:\n\n1. Claire earns 1 badge every month. In a year (which has 12 months), Claire earns 12 badges. So, Claire's total badges in a year = 12.\n\n2. Amber takes twice as long to earn a badge as Claire. Thi"
+        },
+        {
+          "question": "Rory is retrieving tennis balls from the court after a tennis match. In the first of three sets, he had to retrieve four more balls than in the second set. In the third set, he ret",
+          "gold": 10.0,
+          "pred": 10.0,
+          "correct": true,
+          "truncated": false,
+          "generation": "Let's denote the number of balls retrieved in the second set as x. According to the problem:\n\n- In the first set, Rory retrieved 4 more balls than in the second set, so he retrieved x + 4 balls.\n- In the third set, he retrieved half as many"
+        }
+      ]
+    },
+    "instruction_following": {
+      "n": 20,
+      "accuracy": 0.85,
+      "seconds": 36.41533281514421
+    },
+    "long_context_recall": {
+      "length": 1024,
+      "n_probes": 2,
+      "accuracy": 1.0,
+      "scoring": "generation",
+      "items": [
+        {
+          "key": "record amber",
+          "value": "Cobalt",
+          "generation": "Cobalt",
+          "correct": true
+        },
+        {
+          "key": "record basalt",
+          "value": "Marigold",
+          "generation": "Marigold",
+          "correct": true
+        }
+      ],
+      "seconds": 38.676987438928336
+    },
+    "anchor_speed": {
+      "prompt_tokens": 355,
+      "predicted_tokens": 16,
+      "prefill_tokens_per_sec": 30.219941586129817,
+      "decode_tokens_per_sec": 9.610025178265968
+    }
+  },
+  "wall_seconds": 429.5949676036835
+}

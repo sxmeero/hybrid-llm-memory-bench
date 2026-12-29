@@ -1,0 +1,1466 @@
+{
+  "vllm_capability": {
+    "Hob-forge/Qwen3.5-4B-FP8|kv=auto|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.444,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.94,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 1
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "Hob-forge/Qwen3.5-4B-FP8|kv=fp8|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.447,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.9533333333333334,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 1
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "QuantTrio/Qwen3.5-4B-AWQ|kv=fp8|q=auto": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.44566666666666666,
+        "std": 0.007234178138070242,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.94,
+        "std": 0.01855921454276672,
+        "n": 3
+      },
+      "if": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "QuantTrio/Qwen3.5-4B-AWQ|kv=int4_per_token_head|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.446,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.94,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 1
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "Qwen/Qwen3-4B-Instruct-2507|kv=auto|q=auto": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.43133333333333335,
+        "std": 0.025146238950056417,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.9266666666666667,
+        "std": 0.012018504251546632,
+        "n": 3
+      },
+      "if": {
+        "mean": 0.9499999999999998,
+        "std": 1.3597399555105182e-16,
+        "n": 3
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "Qwen/Qwen3.5-4B|kv=auto|q=auto": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.44533333333333336,
+        "std": 0.016165807537309534,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.9377777777777778,
+        "std": 0.01347150628109124,
+        "n": 3
+      },
+      "if": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "Qwen/Qwen3.5-4B|kv=fp8|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.453,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.9533333333333334,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 1
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "Qwen/Qwen3.5-4B|kv=int4_per_token_head|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.457,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.9433333333333334,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 1
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "Qwen/Qwen3.5-4B|kv=int8_per_token_head|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.453,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.9533333333333334,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 1
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "axteam/Qwen3.5-4B-AWQ-4bit|kv=fp8|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.421,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.95,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": 0.95,
+        "std": 0.0,
+        "n": 1
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "cyankiwi/Qwen3.5-4B-AWQ-4bit|kv=fp8|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.404,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.95,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 1
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "ibm-granite/granite-4.0-h-micro|kv=auto|q=auto": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.31833333333333336,
+        "std": 0.011590225767142484,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.8555555555555556,
+        "std": 0.02168802366215904,
+        "n": 3
+      },
+      "if": {
+        "mean": 0.9,
+        "std": 0.0,
+        "n": 2
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "ibm-granite/granite-4.0-h-micro|kv=auto|q=fp8": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.3133333333333333,
+        "std": 0.015011106998930284,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.8666666666666667,
+        "std": 0.010000000000000009,
+        "n": 3
+      },
+      "if": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 2
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "ibm-granite/granite-4.0-h-micro|kv=fp8|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.298,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.8833333333333333,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "ibm-granite/granite-4.0-h-micro|kv=fp8|q=fp8": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.31666666666666665,
+        "std": 0.008621678104251716,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.8555555555555555,
+        "std": 0.009622504486493794,
+        "n": 3
+      },
+      "if": {
+        "mean": 0.9,
+        "std": 0.0,
+        "n": 3
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "ibm-granite/granite-4.0-h-micro|kv=int4_per_token_head|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.252,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.8466666666666667,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": 0.9,
+        "std": 0.0,
+        "n": 1
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "ibm-granite/granite-4.0-h-micro|kv=int8_per_token_head|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.307,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.88,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": 0.9,
+        "std": 0.0,
+        "n": 1
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "ibm-granite/granite-4.0-micro|kv=auto|q=auto": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.313,
+        "std": 0.012489995996796807,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.8588888888888889,
+        "std": 0.015396007178390054,
+        "n": 3
+      },
+      "if": {
+        "mean": 0.85,
+        "std": 0.0,
+        "n": 2
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "ibm-granite/granite-4.0-micro|kv=auto|q=fp8": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.30433333333333334,
+        "std": 0.007767453465154036,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.87,
+        "std": 0.008819171036881984,
+        "n": 3
+      },
+      "if": {
+        "mean": 0.925,
+        "std": 0.03535533905932733,
+        "n": 2
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "ibm-granite/granite-4.0-micro|kv=fp8|q=auto": {
+      "seeds": [
+        0
+      ],
+      "mmlu": {
+        "mean": 0.314,
+        "std": 0.0,
+        "n": 1
+      },
+      "gsm8k": {
+        "mean": 0.87,
+        "std": 0.0,
+        "n": 1
+      },
+      "if": {
+        "mean": 0.9,
+        "std": 0.0,
+        "n": 1
+      },
+      "chat": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall4k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall16k": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    }
+  },
+  "hf_capability": {
+    "ibm-granite/granite-4.0-h-micro|nf4": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.313,
+        "std": 0.01951922129594315,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.8322222222222222,
+        "std": 0.019531550923607685,
+        "n": 3
+      },
+      "if": {
+        "mean": 0.8000000000000002,
+        "std": 1.3597399555105182e-16,
+        "n": 3
+      },
+      "chat": {
+        "mean": 0.5,
+        "std": 0.0,
+        "n": 3
+      },
+      "recall4k": {
+        "mean": 0.6666666666666666,
+        "std": 0.07216878364870323,
+        "n": 3
+      },
+      "recall16k": {
+        "mean": 0.6666666666666666,
+        "std": 0.07216878364870323,
+        "n": 3
+      }
+    },
+    "ibm-granite/granite-4.0-h-micro|none": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.31866666666666665,
+        "std": 0.007571877794400371,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.8644444444444445,
+        "std": 0.013877773329774202,
+        "n": 3
+      },
+      "if": {
+        "mean": 0.9499999999999998,
+        "std": 1.3597399555105182e-16,
+        "n": 3
+      },
+      "chat": {
+        "mean": 0.5,
+        "std": 0.0,
+        "n": 3
+      },
+      "recall4k": {
+        "mean": 0.6666666666666666,
+        "std": 0.07216878364870323,
+        "n": 3
+      },
+      "recall16k": {
+        "mean": 0.6666666666666666,
+        "std": 0.07216878364870323,
+        "n": 3
+      }
+    },
+    "ibm-granite/granite-4.0-micro|nf4": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.28733333333333333,
+        "std": 0.016653327995729054,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.8300000000000001,
+        "std": 0.005773502691896262,
+        "n": 3
+      },
+      "if": {
+        "mean": 0.9499999999999998,
+        "std": 1.3597399555105182e-16,
+        "n": 3
+      },
+      "chat": {
+        "mean": 0.5,
+        "std": 0.0,
+        "n": 3
+      },
+      "recall4k": {
+        "mean": 0.875,
+        "std": 0.0,
+        "n": 3
+      },
+      "recall16k": {
+        "mean": 0.875,
+        "std": 0.0,
+        "n": 3
+      }
+    },
+    "ibm-granite/granite-4.0-micro|none": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu": {
+        "mean": 0.31066666666666665,
+        "std": 0.009291573243177578,
+        "n": 3
+      },
+      "gsm8k": {
+        "mean": 0.86,
+        "std": 0.012018504251546616,
+        "n": 3
+      },
+      "if": {
+        "mean": 0.85,
+        "std": 0.0,
+        "n": 3
+      },
+      "chat": {
+        "mean": 0.5,
+        "std": 0.0,
+        "n": 3
+      },
+      "recall4k": {
+        "mean": 0.875,
+        "std": 0.0,
+        "n": 3
+      },
+      "recall16k": {
+        "mean": 0.875,
+        "std": 0.0,
+        "n": 3
+      }
+    }
+  },
+  "speed": {
+    "locked_spec_mtp::09ccf6f06064_vllm_speed_locked_spec_mtp_natural": {
+      "variant": "locked_spec_mtp",
+      "model_id": "cyankiwi/Qwen3.5-4B-AWQ-4bit",
+      "contexts": [
+        {
+          "L": 1024,
+          "prefill": 22246.276974746997,
+          "decode": 189.24482220720495
+        },
+        {
+          "L": 4096,
+          "prefill": 23032.257418763787,
+          "decode": 180.53704321422833
+        },
+        {
+          "L": 16384,
+          "prefill": 19965.414647261554,
+          "decode": 147.76551539924628
+        }
+      ],
+      "throughput": [],
+      "file": "09ccf6f06064_vllm_speed_locked_spec_mtp_natural.json"
+    },
+    "locked_spec_ngram::1b66a0286488_vllm_speed_locked_spec_ngram": {
+      "variant": "locked_spec_ngram",
+      "model_id": "cyankiwi/Qwen3.5-4B-AWQ-4bit",
+      "contexts": [
+        {
+          "L": 1024,
+          "prefill": 19170.669714057225,
+          "decode": 595.5047511804413
+        },
+        {
+          "L": 4096,
+          "prefill": 22480.250419453638,
+          "decode": 576.3939633875467
+        },
+        {
+          "L": 16384,
+          "prefill": 19607.203403623724,
+          "decode": 530.2289211952888
+        }
+      ],
+      "throughput": [],
+      "file": "1b66a0286488_vllm_speed_locked_spec_ngram.json"
+    },
+    "locked_plain::1c18d96c2533_vllm_speed_locked_plain_natural": {
+      "variant": "locked_plain",
+      "model_id": "cyankiwi/Qwen3.5-4B-AWQ-4bit",
+      "contexts": [
+        {
+          "L": 1024,
+          "prefill": 22135.077364147222,
+          "decode": 180.5899897950896
+        },
+        {
+          "L": 4096,
+          "prefill": 22630.943170357346,
+          "decode": 178.7328287647899
+        },
+        {
+          "L": 16384,
+          "prefill": 19681.78193683379,
+          "decode": 171.0764365785971
+        }
+      ],
+      "throughput": [],
+      "file": "1c18d96c2533_vllm_speed_locked_plain_natural.json"
+    },
+    "fp8_checkpoint::2026bb2cd01d_vllm_speed_fp8_checkpoint": {
+      "variant": "fp8_checkpoint",
+      "model_id": "Hob-forge/Qwen3.5-4B-FP8",
+      "contexts": [
+        {
+          "L": 1024,
+          "prefill": 21204.65509272248,
+          "decode": 130.28698155503093
+        },
+        {
+          "L": 4096,
+          "prefill": 22137.675327038403,
+          "decode": 127.89122431268763
+        },
+        {
+          "L": 16384,
+          "prefill": 19445.722861330378,
+          "decode": 122.83752310970888
+        }
+      ],
+      "throughput": [],
+      "file": "2026bb2cd01d_vllm_speed_fp8_checkpoint.json"
+    },
+    "locked_plain::2a91697b512c_vllm_speed_locked_plain_granite-4.0-h-micro_natural": {
+      "variant": "locked_plain",
+      "model_id": "ibm-granite/granite-4.0-h-micro",
+      "contexts": [
+        {
+          "L": 1024,
+          "prefill": 30697.956718226174,
+          "decode": 358.7152469939046
+        },
+        {
+          "L": 4096,
+          "prefill": 36816.950624740406,
+          "decode": 210.8741582629025
+        },
+        {
+          "L": 16384,
+          "prefill": 34795.08089725454,
+          "decode": 256.9314649460948
+        }
+      ],
+      "throughput": [],
+      "file": "2a91697b512c_vllm_speed_locked_plain_granite-4.0-h-micro_natural.json"
+    },
+    "locked_spec_ngram::55d785d6e15f_vllm_speed_locked_spec_ngram_granite-4.0-h-micro_natural": {
+      "variant": "locked_spec_ngram",
+      "model_id": "ibm-granite/granite-4.0-h-micro",
+      "contexts": [
+        {
+          "L": 1024,
+          "prefill": 29740.41353058605,
+          "decode": 218.3002639356954
+        },
+        {
+          "L": 4096,
+          "prefill": 35008.332470305555,
+          "decode": 156.00502944609212
+        },
+        {
+          "L": 16384,
+          "prefill": 33982.637539556956,
+          "decode": 129.66692327750894
+        }
+      ],
+      "throughput": [],
+      "file": "55d785d6e15f_vllm_speed_locked_spec_ngram_granite-4.0-h-micro_natural.json"
+    },
+    "locked_plain::56fc5a17584e_vllm_speed_locked_plain": {
+      "variant": "locked_plain",
+      "model_id": "cyankiwi/Qwen3.5-4B-AWQ-4bit",
+      "contexts": [
+        {
+          "L": 1024,
+          "prefill": 22979.111157658393,
+          "decode": 178.53598318891432
+        },
+        {
+          "L": 4096,
+          "prefill": 22674.596915028713,
+          "decode": 178.14763001247343
+        },
+        {
+          "L": 16384,
+          "prefill": 19724.623382039663,
+          "decode": 169.60316298180433
+        }
+      ],
+      "throughput": [],
+      "file": "56fc5a17584e_vllm_speed_locked_plain.json"
+    },
+    "locked_spec_ngram::73f1ad713da4_vllm_speed_locked_spec_ngram_natural": {
+      "variant": "locked_spec_ngram",
+      "model_id": "cyankiwi/Qwen3.5-4B-AWQ-4bit",
+      "contexts": [
+        {
+          "L": 1024,
+          "prefill": 22062.165710521625,
+          "decode": 226.91716901028852
+        },
+        {
+          "L": 4096,
+          "prefill": 22483.31323457176,
+          "decode": 303.1600382669087
+        },
+        {
+          "L": 16384,
+          "prefill": 19529.76334980935,
+          "decode": 412.99059152370245
+        }
+      ],
+      "throughput": [],
+      "file": "73f1ad713da4_vllm_speed_locked_spec_ngram_natural.json"
+    },
+    "locked_spec_ngram::b677b5cd0f78_vllm_speed_locked_spec_ngram_granite-4.0-h-micro": {
+      "variant": "locked_spec_ngram",
+      "model_id": "ibm-granite/granite-4.0-h-micro",
+      "contexts": [
+        {
+          "L": 1024,
+          "prefill": 29450.86644937949,
+          "decode": 531.2982228605457
+        },
+        {
+          "L": 4096,
+          "prefill": 35369.358907830756,
+          "decode": 540.9925373686234
+        },
+        {
+          "L": 16384,
+          "prefill": 34503.74439966638,
+          "decode": 524.6946753981531
+        }
+      ],
+      "throughput": [],
+      "file": "b677b5cd0f78_vllm_speed_locked_spec_ngram_granite-4.0-h-micro.json"
+    },
+    "locked_spec_mtp::d69d626c5adf_vllm_speed_locked_spec_mtp": {
+      "variant": "locked_spec_mtp",
+      "model_id": "cyankiwi/Qwen3.5-4B-AWQ-4bit",
+      "contexts": [
+        {
+          "L": 1024,
+          "prefill": 18156.861846014348,
+          "decode": 276.83497293462653
+        },
+        {
+          "L": 4096,
+          "prefill": 22717.71213825701,
+          "decode": 246.79030696517046
+        },
+        {
+          "L": 16384,
+          "prefill": 19783.17901443488,
+          "decode": 167.96755160083308
+        }
+      ],
+      "throughput": [],
+      "file": "d69d626c5adf_vllm_speed_locked_spec_mtp.json"
+    },
+    "throughput::f1a62cfb4dff_vllm_speed_throughput": {
+      "variant": "throughput",
+      "model_id": "cyankiwi/Qwen3.5-4B-AWQ-4bit",
+      "contexts": [
+        {
+          "L": 1024,
+          "prefill": 21848.32241688601,
+          "decode": 181.67975985900557
+        },
+        {
+          "L": 4096,
+          "prefill": 22556.543681956686,
+          "decode": 178.14459489327072
+        },
+        {
+          "L": 16384,
+          "prefill": 19486.374306786987,
+          "decode": 171.79475306028323
+        }
+      ],
+      "throughput": [
+        {
+          "context_length": 1024,
+          "batch_size": 8,
+          "max_tokens": 32,
+          "wall_seconds": 0.5853797919999977,
+          "output_tokens_per_sec": 437.32292009151047,
+          "prompt_plus_output_tokens_per_sec": 14431.656363019845
+        },
+        {
+          "context_length": 4096,
+          "batch_size": 8,
+          "max_tokens": 32,
+          "wall_seconds": 1.793399719000007,
+          "output_tokens_per_sec": 142.74564520548975,
+          "prompt_plus_output_tokens_per_sec": 18414.188231508175
+        }
+      ],
+      "file": "f1a62cfb4dff_vllm_speed_throughput.json"
+    }
+  },
+  "retention": {
+    "aggressive_30steps_lr5e-4": {
+      "locomo_static": {
+        "n_questions": 4,
+        "mean_score": 0.7222222222222222,
+        "mean_full_value_nll": 1.9978200481221609,
+        "mean_noctx_score": 0.0,
+        "mean_noctx_value_nll": 3.452005197889992
+      },
+      "locomo_sure": {
+        "n_questions": 4,
+        "mean_score": 0.32142857142857145,
+        "mean_full_value_nll": 2.145926514335068,
+        "mean_noctx_score": 0.32142857142857145,
+        "mean_noctx_value_nll": 3.153859896209906
+      },
+      "mab_static": {
+        "n_questions": 2,
+        "full_substring_exact_match": 1.0,
+        "noctx_substring_exact_match": 0.0,
+        "full_exact_match": 1.0,
+        "noctx_exact_match": 0.0,
+        "full_f1": 1.0,
+        "noctx_f1": 0.0,
+        "mean_full_value_nll": 0.07699707439269332,
+        "mean_noctx_value_nll": 4.599457530700602
+      },
+      "mab_sure": {
+        "n_questions": 2,
+        "full_substring_exact_match": 0.0,
+        "noctx_substring_exact_match": 0.0,
+        "full_exact_match": 0.0,
+        "noctx_exact_match": 0.0,
+        "full_f1": 0.0,
+        "noctx_f1": 0.0,
+        "mean_full_value_nll": 1.4079246977184083,
+        "mean_noctx_value_nll": 4.263731514422398
+      }
+    },
+    "gentle_5steps_lr1e-4": {
+      "locomo_static": {
+        "n_questions": 4,
+        "mean_score": 0.7222222222222222,
+        "mean_full_value_nll": 1.9978200481221609,
+        "mean_noctx_score": 0.0,
+        "mean_noctx_value_nll": 3.452005197889992
+      },
+      "locomo_sure": {
+        "n_questions": 4,
+        "mean_score": 0.7222222222222222,
+        "mean_full_value_nll": 1.9789299180729791,
+        "mean_noctx_score": 0.0,
+        "mean_noctx_value_nll": 3.4289230355549427
+      },
+      "mab_static": {
+        "n_questions": 2,
+        "full_substring_exact_match": 1.0,
+        "noctx_substring_exact_match": 0.0,
+        "full_exact_match": 1.0,
+        "noctx_exact_match": 0.0,
+        "full_f1": 1.0,
+        "noctx_f1": 0.0,
+        "mean_full_value_nll": 0.07192322857870295,
+        "mean_noctx_value_nll": 4.599457530700602
+      },
+      "mab_sure": {
+        "n_questions": 2,
+        "full_substring_exact_match": 1.0,
+        "noctx_substring_exact_match": 0.0,
+        "full_exact_match": 1.0,
+        "noctx_exact_match": 0.0,
+        "full_f1": 1.0,
+        "noctx_f1": 0.0,
+        "mean_full_value_nll": 0.08118739155104322,
+        "mean_noctx_value_nll": 4.579399810805626
+      }
+    }
+  },
+  "hf_quant_cache": {
+    "default": {
+      "nll": 0.008460789887749343,
+      "greedy_match": 1.0,
+      "bytes_1k": 85459136,
+      "bytes_4k": 186122432
+    },
+    "int4_kv_bf16_state": {
+      "nll": 0.008222134175412066,
+      "greedy_match": 1.0,
+      "bytes_1k": 36175872,
+      "bytes_4k": 64487424
+    },
+    "int4_kv_int8_state_ef": {
+      "nll": 0.060490857810549414,
+      "greedy_match": 1.0,
+      "bytes_1k": 36176064,
+      "bytes_4k": 64487616
+    },
+    "int4_kv_int8_state_noef": {
+      "nll": 0.0653012286138619,
+      "greedy_match": 1.0,
+      "bytes_1k": 23593056,
+      "bytes_4k": 51904608
+    }
+  },
+  "paired_vllm": {
+    "Qwen3.5 bf16 - baseline": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu_pro": {
+        "diff": 0.014,
+        "ci95_half": 0.017909104882402382,
+        "p_value": 0.1256255157315833,
+        "b": 397,
+        "c": 355,
+        "n": 3000
+      },
+      "gsm8k": {
+        "diff": 0.011111111111111112,
+        "ci95_half": 0.016280820934937545,
+        "p_value": 0.18144920772142037,
+        "b": 33,
+        "c": 23,
+        "n": 900
+      }
+    },
+    "QuantTrio AWQ - bf16": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu_pro": {
+        "diff": 0.0003333333333333333,
+        "ci95_half": 0.011221362164622868,
+        "p_value": 0.953571597069455,
+        "b": 148,
+        "c": 147,
+        "n": 3000
+      },
+      "gsm8k": {
+        "diff": 0.0022222222222222222,
+        "ci95_half": 0.013772710816586231,
+        "p_value": 0.7518296340458492,
+        "b": 21,
+        "c": 19,
+        "n": 900
+      }
+    },
+    "Hob-forge FP8 - bf16": {
+      "seeds": [
+        0
+      ],
+      "mmlu_pro": {
+        "diff": -0.004,
+        "ci95_half": 0.010732498982063778,
+        "p_value": 0.46520881845214174,
+        "b": 13,
+        "c": 17,
+        "n": 1000
+      },
+      "gsm8k": {
+        "diff": -0.01,
+        "ci95_half": 0.019567306065646,
+        "p_value": 0.31731050786291415,
+        "b": 3,
+        "c": 6,
+        "n": 300
+      }
+    },
+    "fp8 KV - bf16": {
+      "seeds": [
+        0
+      ],
+      "mmlu_pro": {
+        "diff": 0.005,
+        "ci95_half": 0.006493193359203158,
+        "p_value": 0.1316680160228143,
+        "b": 8,
+        "c": 3,
+        "n": 1000
+      },
+      "gsm8k": {
+        "diff": 0.0033333333333333335,
+        "ci95_half": 0.019596370034231304,
+        "p_value": 0.7388826803635273,
+        "b": 5,
+        "c": 4,
+        "n": 300
+      }
+    },
+    "int8 KV - bf16": {
+      "seeds": [
+        0
+      ],
+      "mmlu_pro": {
+        "diff": 0.005,
+        "ci95_half": 0.005176404157327748,
+        "p_value": 0.058781721355358904,
+        "b": 6,
+        "c": 1,
+        "n": 1000
+      },
+      "gsm8k": {
+        "diff": 0.0033333333333333335,
+        "ci95_half": 0.017281459129067478,
+        "p_value": 0.7054569861112734,
+        "b": 4,
+        "c": 3,
+        "n": 300
+      }
+    },
+    "int4 KV - bf16": {
+      "seeds": [
+        0
+      ],
+      "mmlu_pro": {
+        "diff": 0.009,
+        "ci95_half": 0.013136241106191679,
+        "p_value": 0.17971249487899985,
+        "b": 27,
+        "c": 18,
+        "n": 1000
+      },
+      "gsm8k": {
+        "diff": -0.006666666666666667,
+        "ci95_half": 0.02261955365181655,
+        "p_value": 0.5637028616507731,
+        "b": 5,
+        "c": 7,
+        "n": 300
+      }
+    },
+    "Granite hybrid FP8 - bf16": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu_pro": {
+        "diff": -0.005,
+        "ci95_half": 0.008640935391752704,
+        "p_value": 0.25683925795785667,
+        "b": 80,
+        "c": 95,
+        "n": 3000
+      },
+      "gsm8k": {
+        "diff": 0.011111111111111112,
+        "ci95_half": 0.017677451479478818,
+        "p_value": 0.21835469056590176,
+        "b": 38,
+        "c": 28,
+        "n": 900
+      }
+    },
+    "Granite dense FP8 - bf16": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "mmlu_pro": {
+        "diff": -0.008666666666666666,
+        "ci95_half": 0.007888162435409619,
+        "p_value": 0.03141505531695071,
+        "b": 60,
+        "c": 86,
+        "n": 3000
+      },
+      "gsm8k": {
+        "diff": 0.011111111111111112,
+        "ci95_half": 0.01740709219572765,
+        "p_value": 0.21129954733371054,
+        "b": 37,
+        "c": 27,
+        "n": 900
+      }
+    },
+    "Granite hybrid int8 KV - bf16": {
+      "seeds": [
+        0
+      ],
+      "mmlu_pro": {
+        "diff": 0.002,
+        "ci95_half": 0.008314651742556628,
+        "p_value": 0.6373518882339371,
+        "b": 10,
+        "c": 8,
+        "n": 1000
+      },
+      "gsm8k": {
+        "diff": 0.0033333333333333335,
+        "ci95_half": 0.014604106981967119,
+        "p_value": 0.6547208460185772,
+        "b": 3,
+        "c": 2,
+        "n": 300
+      }
+    },
+    "Granite hybrid int4 KV - bf16": {
+      "seeds": [
+        0
+      ],
+      "mmlu_pro": {
+        "diff": -0.053,
+        "ci95_half": 0.021842439094570003,
+        "p_value": 2.5637960924681074e-06,
+        "b": 37,
+        "c": 90,
+        "n": 1000
+      },
+      "gsm8k": {
+        "diff": -0.03,
+        "ci95_half": 0.03850234740318511,
+        "p_value": 0.1281901743451079,
+        "b": 13,
+        "c": 22,
+        "n": 300
+      }
+    }
+  }
+}

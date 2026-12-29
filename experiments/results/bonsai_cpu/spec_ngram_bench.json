@@ -1,0 +1,168 @@
+{
+  "plain": {
+    "config": "plain",
+    "gdn_inplace": true,
+    "load_s": 6.04,
+    "rss_start_kb": {
+      "VmHWM": 7388584,
+      "VmRSS": 7388584
+    },
+    "rss_end_kb": {
+      "VmHWM": 7703732,
+      "VmRSS": 7703732
+    },
+    "rows": [
+      {
+        "prompt": "code_edit",
+        "prompt_n": 200,
+        "predicted_n": 112,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "pp_tps": 6.73,
+        "dec_tps": 3.344,
+        "wall_s": 62.92,
+        "text": "```python\ndef summarize_metrics(records: list[float | None], threshold: float = 0.05) -> dict[str, float | int]:\n    # Filter out invalid entries before computing summary stats\n    valid = [x for x in records if x is not None and x >= 0.0]\n    if not valid:\n        return {'count': 0, 'mean': 0.0, 'above_threshold': 0}\n    total = sum(valid)\n    mean_val = total / len(valid)"
+      },
+      {
+        "prompt": "structured_extract",
+        "prompt_n": 179,
+        "predicted_n": 112,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "pp_tps": 6.15,
+        "dec_tps": 3.354,
+        "wall_s": 62.21,
+        "text": "{\n  \"model_name\": \"Ternary-Bonsai-2.5-27B-PTQ1_0\",\n  \"hardware\": \"Intel Core i5-8265U laptop with dual-channel DDR4-2400 memory\",\n  \"decode_tps\": \"3.68\",\n  \"prefill_tps\": \"6.39\",\n  \"peak_rss_gb\": \"7.66\",\n  \"flags\": \"-cram 0 --no-cache"
+      },
+      {
+        "prompt": "open_ended",
+        "prompt_n": 47,
+        "predicted_n": 84,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "pp_tps": 5.932,
+        "dec_tps": 3.391,
+        "wall_s": 32.41,
+        "text": "Single-token decoding is memory-bound because generating one token requires loading the entire model\u2019s weights from DRAM into the processor. The arithmetic intensity is extremely low, meaning the CPU performs very few floating-point operations per byte of data accessed. Since DRAM bandwidth is significantly lower than the CPU\u2019s peak compute capability, the bottleneck is the time required to fetch these large weight matrices, not the speed of the arithmetic units themselves."
+      }
+    ],
+    "spec_log_tail": []
+  },
+  "ngram_simple_4_8": {
+    "config": "ngram_simple_4_8",
+    "gdn_inplace": true,
+    "load_s": 6.53,
+    "rss_start_kb": {
+      "VmHWM": 7389484,
+      "VmRSS": 7389484
+    },
+    "rss_end_kb": {
+      "VmHWM": 7865704,
+      "VmRSS": 7865704
+    },
+    "rows": [
+      {
+        "prompt": "code_edit",
+        "prompt_n": 200,
+        "predicted_n": 112,
+        "draft_n": 88,
+        "draft_n_accepted": 66,
+        "pp_tps": 6.213,
+        "dec_tps": 3.534,
+        "wall_s": 63.6,
+        "text": "```python\ndef summarize_metrics(records: list[float | None], threshold: float = 0.05) -> dict[str, float | int]:\n    # Filter out invalid entries before computing summary stats\n    valid = [x for x in records if x is not None and x >= 0.0]\n    if not valid:\n        return {'count': 0, 'mean': 0.0, 'above_threshold': 0}\n    total = sum(valid)\n    mean_val = total / len(valid)"
+      },
+      {
+        "prompt": "structured_extract",
+        "prompt_n": 179,
+        "predicted_n": 112,
+        "draft_n": 114,
+        "draft_n_accepted": 31,
+        "pp_tps": 6.158,
+        "dec_tps": 2.312,
+        "wall_s": 77.07,
+        "text": "{\n  \"model_name\": \"Ternary-Bonsai-2.5-27B-PTQ1_0\",\n  \"hardware\": \"Intel Core i5-8265U laptop with dual-channel DDR4-2400 memory\",\n  \"decode_tps\": \"3.68\",\n  \"prefill_tps\": \"6.39\",\n  \"peak_rss_gb\": \"7.66\",\n  \"flags\": \"-cram 0 --no-cache"
+      },
+      {
+        "prompt": "open_ended",
+        "prompt_n": 47,
+        "predicted_n": 84,
+        "draft_n": 0,
+        "draft_n_accepted": 0,
+        "pp_tps": 5.915,
+        "dec_tps": 3.395,
+        "wall_s": 32.4,
+        "text": "Single-token decoding is memory-bound because generating one token requires loading the entire model\u2019s weights from DRAM into the processor. The arithmetic intensity is extremely low, meaning the CPU performs very few floating-point operations per byte of data accessed. Since DRAM bandwidth is significantly lower than the CPU\u2019s peak compute capability, the bottleneck is the time required to fetch these large weight matrices, not the speed of the arithmetic units themselves."
+      }
+    ],
+    "spec_log_tail": [
+      "0.06.242.426 I srv    load_model: speculative decoding enabled: ngram-simple",
+      "1.10.120.974 I slot print_timing: id  0 | task 0 | draft acceptance = 0.75000 (   66 accepted /    88 generated), mean len =  7.00",
+      "2.27.194.633 I slot print_timing: id  0 | task 51 | draft acceptance = 0.27193 (   31 accepted /   114 generated), mean len =  3.07"
+    ],
+    "exact_match_vs_plain": {
+      "code_edit": true,
+      "structured_extract": true,
+      "open_ended": true
+    }
+  },
+  "ngram_mod_4_8": {
+    "config": "ngram_mod_4_8",
+    "gdn_inplace": true,
+    "load_s": 6.52,
+    "rss_start_kb": {
+      "VmHWM": 7404840,
+      "VmRSS": 7404840
+    },
+    "rss_end_kb": {
+      "VmHWM": 7882088,
+      "VmRSS": 7882088
+    },
+    "rows": [
+      {
+        "prompt": "code_edit",
+        "prompt_n": 200,
+        "predicted_n": 112,
+        "draft_n": 93,
+        "draft_n_accepted": 63,
+        "pp_tps": 6.213,
+        "dec_tps": 3.157,
+        "wall_s": 67.35,
+        "text": "```python\ndef summarize_metrics(records: list[float | None], threshold: float = 0.05) -> dict[str, float | int]:\n    # Filter out invalid entries before computing summary stats\n    valid = [x for x in records if x is not None and x >= 0.0]\n    if not valid:\n        return {'count': 0, 'mean': 0.0, 'above_threshold': 0}\n    total = sum(valid)\n    mean_val = total / len(valid)"
+      },
+      {
+        "prompt": "structured_extract",
+        "prompt_n": 179,
+        "predicted_n": 112,
+        "draft_n": 106,
+        "draft_n_accepted": 31,
+        "pp_tps": 6.162,
+        "dec_tps": 2.396,
+        "wall_s": 75.38,
+        "text": "{\n  \"model_name\": \"Ternary-Bonsai-2.5-27B-PTQ1_0\",\n  \"hardware\": \"Intel Core i5-8265U laptop with dual-channel DDR4-2400 memory\",\n  \"decode_tps\": \"3.68\",\n  \"prefill_tps\": \"6.39\",\n  \"peak_rss_gb\": \"7.66\",\n  \"flags\": \"-cram 0 --no-cache"
+      },
+      {
+        "prompt": "open_ended",
+        "prompt_n": 47,
+        "predicted_n": 84,
+        "draft_n": 0,
+        "draft_n_accepted": 0,
+        "pp_tps": 5.911,
+        "dec_tps": 3.387,
+        "wall_s": 32.46,
+        "text": "Single-token decoding is memory-bound because generating one token requires loading the entire model\u2019s weights from DRAM into the processor. The arithmetic intensity is extremely low, meaning the CPU performs very few floating-point operations per byte of data accessed. Since DRAM bandwidth is significantly lower than the CPU\u2019s peak compute capability, the bottleneck is the time required to fetch these large weight matrices, not the speed of the arithmetic units themselves."
+      }
+    ],
+    "spec_log_tail": [
+      "0.06.140.286 W spec common_specu: ngram_mod n_match=4 is too small - poor quality is possible, see: https://github.com/ggml-org/llama.cpp/pull/19164",
+      "0.06.140.332 I srv    load_model: speculative decoding enabled: ngram-mod",
+      "1.13.864.397 I slot print_timing: id  0 | task 0 | draft acceptance = 0.67742 (   63 accepted /    93 generated), mean len =  6.25",
+      "2.29.246.896 I slot print_timing: id  0 | task 54 | draft acceptance = 0.29245 (   31 accepted /   106 generated), mean len =  3.21"
+    ],
+    "exact_match_vs_plain": {
+      "code_edit": true,
+      "structured_extract": true,
+      "open_ended": true
+    }
+  }
+}

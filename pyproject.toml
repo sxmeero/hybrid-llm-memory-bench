@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hybrid-llm-memory-bench"
+version = "0.1.0"
+description = "Paired multi-seed memory, speed, and quantization benchmarks for hybrid linear-attention LLMs (Qwen3.5 Gated DeltaNet & Granite 4.0 Mamba-2)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+gpu = [
+    "torch>=2.4",
+    "transformers==5.27.1",
+    "huggingface-hub",
+    "modal",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/plastic_core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

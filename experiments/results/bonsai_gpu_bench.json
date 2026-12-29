@@ -1,0 +1,28 @@
+{
+  "gpu": "NVIDIA L40S, 46068 MiB, 620.70.10",
+  "bin": "/opt/prism/llama-prism-b12397-30256a2/llama-bench",
+  "cli": "/opt/prism/llama-prism-b12397-30256a2/llama-cli",
+  "model_size": 5993834848,
+  "download_seconds": 19.48,
+  "bench_seconds": 5.2,
+  "bench": [
+    {
+      "n_prompt": 512,
+      "n_gen": 0,
+      "avg_ts": 3821.871765,
+      "avg_ns": 133965777
+    },
+    {
+      "n_prompt": 0,
+      "n_gen": 128,
+      "avg_ts": 94.876807,
+      "avg_ns": 1349118276
+    }
+  ],
+  "deterministic": {
+    "ran": true,
+    "identical": true,
+    "output": "nsai-2.5-27B-PTQ1_0.gguf\nftype      : PTQ1_0 - 1.75 bpw ternary (group 128)\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> The quick brown fox jumps over the lazy dog.\n\n[Start thinking]\n\nThe user has sent the classic pangram \"The quick brown fox jumps over the\n\n\n\nExiting..."
+  },
+  "wall_seconds": 30.75
+}
