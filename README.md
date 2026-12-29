@@ -123,9 +123,13 @@ print(projected_quantized_memory(qwen35_cfg, kv_bits=4, state_bits=16))
 
 See [`docs/serving_config.md`](docs/serving_config.md) for the exact `vllm==0.36.0` launch parameters (`QuantTrio/Qwen3.5-4B-AWQ` + `fp8` KV + `bfloat16` state, and `ibm-granite/granite-4.0-h-micro` + dynamic `fp8` + `fp8` KV + `bfloat16` state).
 
-### Companion CPU optimization write-up
+### Companion CPU optimization & upstream PRs
 
 See [`docs/bonsai_cpu_optimization.md`](docs/bonsai_cpu_optimization.md) (data under `experiments/results/bonsai_cpu/`) for a companion DDR4-2400 roofline & AVX2 kernel study running `Ternary-Bonsai-2.5-27B-PTQ1_0` on a 16.8 W 4-core laptop CPU (~3.2× decode, 2× prefill, <7.5 GiB RSS).
+
+Related upstream CPU kernel PRs tested on the same 4-core AVX2 laptop (`i5-8265U`):
+- [`ggml-org/llama.cpp#36193`](https://github.com/ggml-org/llama.cpp/pull/36193) — plain-AVX2 `Q4_K` 8x8 GEMV/GEMM kernels (+25.8%–28.6% prefill / +4.4% decode on `Qwen3.5-4B-Q4_K_M`, +31.3%–33.1% prefill / +4.6% decode on `granite-4.0-h-micro-UD-Q4_K_XL`, zero extra RSS, exact 5-digit perplexity parity).
+- [`PrismML-Eng/llama.cpp#564`](https://github.com/PrismML-Eng/llama.cpp/pull/564) — AVX2 `PTQ1_0` `nat4` `Q8_K` GEMV/GEMM + row-fused Gated DeltaNet for `Ternary-Bonsai-2.5-27B`.
 
 ---
 
